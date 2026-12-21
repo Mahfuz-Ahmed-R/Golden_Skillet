@@ -2,7 +2,7 @@
   {
     "slug": "pizza-beans-recipe-easy-cheesy-25-minutes",
     "title": "Pizza Beans Recipe — Easy, Cheesy, 25 Minutes",
-    "metaDescription": "Pizza Beans Recipe — Easy, Cheesy, 25 Minutes. Cannellini beans simmered in garlicky marinara and broiled with mozzarella in one skillet.",
+    "metaDescription": "Pizza beans recipe: cannellini beans simmered in garlicky marinara with Italian seasoning, broiled under mozzarella and Parmesan in 25 minutes. Easy, cheesy, one skillet.",
     "category": "Healthy Bean Recipes",
     "categorySlug": "healthy-bean-recipes",
     "readTime": "25 min total",
@@ -28,22 +28,18 @@
     "updatedAt": "2026-12-21",
     "image": "/images/pizza-beans-recipe-easy-cheesy-25-minutes.webp",
     "imageAlt": "Editorial illustration card for Pizza Beans Recipe — Easy, Cheesy, 25 Minutes",
-    "excerpt": "Cannellini beans simmered in garlicky marinara and broiled with mozzarella in one skillet.",
-    "intro": "Pizza Beans Recipe — Easy, Cheesy, 25 Minutes gives you a complete, budget-friendly meal using pantry staples. Cannellini beans simmered in garlicky marinara and broiled with mozzarella in one skillet. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Cannellini beans simmered in garlicky marinara, topped with mozzarella and broiled until bubbling — all the pizza flavour, no dough, one skillet.",
+    "intro": "This pizza beans recipe takes the flavours people save most — tomato, garlic, oregano and a blanket of melted mozzarella — and puts them over creamy cannellini beans instead of crust. It is a research-based weeknight formula built from pantry staples: two cans of beans, a jar of marinara and cheese, finished under the broiler so the top browns like a pizza. Serve it straight from the skillet with crusty bread for scooping.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "5 min",
-      "cookTime": "20 min",
-      "totalTime": "25 min",
-      "servings": 4,
       "estimatedCostPerServing": "$1.90",
       "estimatedProteinPerServing": "19g",
       "estimatedFibrePerServing": "11g",
       "ingredients": [
         {
-          "amount": 2,
+          "amount": 1,
           "unit": "tbsp",
-          "item": "olive oil or butter"
+          "item": "olive oil"
         },
         {
           "amount": 3,
@@ -51,77 +47,140 @@
           "item": "garlic, finely minced"
         },
         {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "crushed red pepper flakes (optional)"
         },
         {
-          "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "amount": 2,
+          "unit": "cans (15 oz each)",
+          "item": "cannellini beans, drained and rinsed"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "marinara sauce (about half a 24 oz jar)"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "Italian seasoning"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "fine salt, plus more to taste"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "shredded low-moisture mozzarella (about 6 oz)"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "finely grated Parmesan"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "torn fresh basil leaves, for serving"
+        },
+        {
+          "amount": 4,
+          "unit": "thick slices",
+          "item": "crusty bread or garlic toast, for serving"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Heat the oven broiler to high and place a rack about 6 inches from the heating element. Use a 10- or 12-inch oven-safe skillet.",
+        "Warm the olive oil in the skillet over medium heat. Add the garlic and red pepper flakes and cook 30-60 seconds, just until fragrant — do not let the garlic brown.",
+        "Add the drained cannellini beans, marinara, Italian seasoning, salt and black pepper. Stir gently so the beans stay mostly whole.",
+        "Simmer uncovered over medium-low heat for 8-10 minutes, stirring occasionally, until the sauce thickens slightly and coats the beans. Taste and add more salt if your marinara is mild.",
+        "Smooth the top, then scatter the mozzarella evenly over the beans and sprinkle with Parmesan.",
+        "Broil 2-4 minutes, watching closely, until the cheese is fully melted, bubbling and spotted golden brown.",
+        "Rest 2 minutes (the sauce is very hot), scatter with torn basil, and serve from the skillet with crusty bread for scooping."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap cannellini beans for butter beans or great northern beans — same 2 cans, same timing; butter beans will be softer and creamier.",
+        "Use provolone or an Italian cheese blend in place of mozzarella for a sharper, more pizza-shop flavour.",
+        "Make it meaty with 4 oz sliced pepperoni or cooked crumbled Italian sausage layered under the cheese before broiling; reduce the added salt."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Refrigerate leftovers in an airtight container for up to 4 days. Reheat in a 375°F (190°C) oven for 12-15 minutes or in the microwave until steaming, then add fresh basil. The beans freeze well for up to 2 months without the basil; thaw overnight in the fridge and reheat until bubbling.",
+      "prepTime": "5 min",
+      "cookTime": "20 min",
+      "totalTime": "25 min",
+      "servings": 4,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why Pizza Beans Taste Like Pizza, Not Just Beans in Sauce",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this pizza beans recipe — easy, cheesy, 25 minutes plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "The pizza impression comes from layering the same signals in the same order: a garlicky tomato base seasoned with oregano-heavy Italian seasoning, then mozzarella melted and browned under direct high heat. Broiling is the step that separates this from a plain bean stew — the cheese blisters and the sauce edges caramelise slightly, which reads as 'pizza' to your palate.",
+          "Cannellini beans are the right base because their skins are thin and their centres turn creamy, so they carry sauce without fighting it. Chickpeas stay firmer and nuttier; cannellini nearly melt into the marinara, which is why this dish spoons like a dip as much as a main."
+        ]
+      },
+      {
+        "heading": "Technique Tips for a Thick, Scoopable Skillet",
+        "paragraphs": [
+          "Drain and rinse the beans well, then let them sit in the colander while the garlic cooks. Extra canning liquid thins the marinara and makes the finished dish soupy. Simmering uncovered for the full 8-10 minutes is the other half of the fix: the sauce should leave a brief trail when you drag a spoon across the pan."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Use low-moisture mozzarella, not fresh mozzarella balls — fresh cheese releases water under the broiler and can pool.",
+          "Keep the garlic pale: 30-60 seconds in warm oil is enough. Browned garlic turns bitter against sweet marinara.",
+          "If your marinara tastes flat, add a pinch of sugar or a teaspoon of tomato paste during the simmer to deepen it.",
+          "Broil on the upper rack but not the topmost slot; 6 inches of distance browns the cheese before it scorches."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "How to Serve Pizza Beans",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Crusty bread is the classic partner because the dish is built for scooping, but it also works spooned over toasted polenta, buttered pasta shells, or a baked potato. A simple green salad with a sharp vinaigrette cuts the richness of the cheese.",
+          "For a party or game-day spread, serve the skillet in the centre with garlic toast points and let people dip. The beans hold their heat well, and a second short broil refreshes the cheese if the top sets."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "Everything here is a standard supermarket item, and most of it keeps in the pantry or freezer, which makes this a reliable backup dinner."
+        ],
+        "bullets": [
+          "Pantry: 2 cans (15 oz) cannellini beans, 1 jar marinara (24 oz), olive oil, Italian seasoning, crushed red pepper flakes, salt, black pepper.",
+          "Dairy: shredded low-moisture mozzarella (6 oz), Parmesan, optional butter for garlic toast.",
+          "Produce: garlic, fresh basil.",
+          "Bakery: crusty bread or a baguette for serving."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "The bean-and-sauce base can be simmered up to 2 days ahead and refrigerated without the cheese. When you are ready, reheat it in the skillet until bubbling, top with mozzarella and Parmesan, and broil as written — the cheese layer stays fresh and stretchy.",
+          "Easy variations: stir in a handful of baby spinach during the last 2 minutes of simmering, add sliced mushrooms sautéed with the garlic, or finish with a drizzle of hot honey for a sweet-heat contrast against the salty cheese."
         ]
       }
     ],
     "faqs": [
       {
         "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "a": "Yes. Cook 1 cup dried cannellini beans (about 3 cups cooked) until tender, then use them exactly as written. Home-cooked beans are often creamier; add 2-3 tablespoons of their cooking liquid if the sauce looks tight."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Why did my pizza beans turn out watery?",
+        "a": "Usually the beans were not drained well, fresh mozzarella released moisture, or the simmer was cut short. Drain and rinse thoroughly, use low-moisture shredded mozzarella, and simmer uncovered until the sauce coats a spoon."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Can I make pizza beans without a broiler?",
+        "a": "Yes. Cover the skillet with a lid over low heat for 3-5 minutes to melt the cheese, or bake at 425°F (220°C) for 8-10 minutes. You lose the browned spots but keep the flavour."
+      },
+      {
+        "q": "How do I scale this for a crowd?",
+        "a": "Double everything in a 9x13-inch baking dish: simmer the beans and sauce on the stove, transfer, top with 3 cups mozzarella, and broil 3-5 minutes. It serves 8 as a main with bread."
       }
     ],
     "relatedSlugs": [
@@ -133,7 +192,7 @@
   {
     "slug": "creamy-miso-butter-beans-recipe-20-minute-skillet",
     "title": "Creamy Miso Butter Beans Recipe (20-Minute Skillet)",
-    "metaDescription": "Creamy Miso Butter Beans Recipe (20-Minute Skillet). Plump butter beans glazed in white miso, garlic, and oat milk for a cozy weeknight bowl.",
+    "metaDescription": "Creamy miso butter beans: big butter beans simmered in a white miso, butter and garlic sauce with lemon and spinach. A 20-minute one-skillet dinner for toast or rice.",
     "category": "Viral Easy Recipes to Try",
     "categorySlug": "viral-easy-recipes-to-try",
     "readTime": "20 min total",
@@ -159,14 +218,10 @@
     "updatedAt": "2026-12-21",
     "image": "/images/creamy-miso-butter-beans-recipe-20-minute-skillet.webp",
     "imageAlt": "Editorial illustration card for Creamy Miso Butter Beans Recipe (20-Minute Skillet)",
-    "excerpt": "Plump butter beans glazed in white miso, garlic, and oat milk for a cozy weeknight bowl.",
-    "intro": "Creamy Miso Butter Beans Recipe (20-Minute Skillet) gives you a complete, budget-friendly meal using pantry staples. Plump butter beans glazed in white miso, garlic, and oat milk for a cozy weeknight bowl. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Butter beans in a silky white-miso and butter sauce with garlic, lemon and spinach — savoury, creamy and ready in one skillet in 20 minutes.",
+    "intro": "Creamy miso butter beans borrow the logic of miso butter pasta — salty, fermented depth rounded out with fat — and apply it to big, tender butter beans that hold their shape in sauce. White miso keeps the flavour mellow and slightly sweet, lemon lifts the richness, and a handful of spinach wilts in at the end. This research-based skillet is designed for toast, rice or a soft egg on top.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "5 min",
-      "cookTime": "15 min",
-      "totalTime": "20 min",
-      "servings": 4,
       "estimatedCostPerServing": "$2.00",
       "estimatedProteinPerServing": "16g",
       "estimatedFibrePerServing": "10g",
@@ -174,85 +229,148 @@
         {
           "amount": 2,
           "unit": "tbsp",
-          "item": "olive oil or butter"
+          "item": "unsalted butter"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "small",
+          "item": "shallot, finely diced (about 1/3 cup)"
         },
         {
           "amount": 3,
           "unit": "cloves",
-          "item": "garlic, finely minced"
+          "item": "garlic, minced"
         },
         {
           "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "unit": "cans (15 oz each)",
+          "item": "butter beans (lima beans), drained and rinsed"
         },
         {
-          "amount": 1,
+          "amount": 0.75,
           "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "item": "low-sodium vegetable or chicken broth"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "white (shiro) miso paste"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "chili crisp or red pepper flakes, plus more to serve"
+        },
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "baby spinach (about 3 oz)"
         },
         {
           "amount": 1,
-          "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "unit": "tbsp",
+          "item": "fresh lemon juice, plus zest of 1/2 lemon"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped chives or sliced spring onions, for serving"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Melt the butter with the olive oil in a 10- or 12-inch skillet over medium heat. Add the shallot and cook 3-4 minutes until soft and translucent.",
+        "Add the garlic and cook 30 seconds until fragrant.",
+        "Add the butter beans and broth. Simmer gently for 5-6 minutes, stirring occasionally, until the beans are hot and the broth reduces slightly.",
+        "Ladle about 1/4 cup of the hot broth into a small bowl, whisk in the miso until smooth, then stir the mixture back into the skillet. Keep the heat low — boiling miso dulls its flavour.",
+        "Stir in the chili crisp or pepper flakes and black pepper. Simmer 1-2 more minutes until the sauce looks glossy and coats the beans; lightly mash a few beans against the pan if you want it thicker.",
+        "Fold in the spinach a handful at a time and cook 1 minute, just until wilted. Remove from the heat and stir in the lemon juice and zest.",
+        "Taste before adding salt — miso and broth are already salty. Serve over toast or rice, topped with chives and extra chili crisp."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Cannellini or great northern beans can replace butter beans 1:1; the sauce will be slightly less creamy because the beans are smaller.",
+        "Swap white miso for yellow miso for a deeper, saltier sauce, and reduce it to 1 1/2 tablespoons. Red miso is stronger still — start with 1 tablespoon.",
+        "Make it dairy-free by using 3 tablespoons olive oil instead of butter and oil; finish with an extra squeeze of lemon to replace the richness."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Refrigerate in an airtight container for up to 4 days; the sauce thickens as it sits, so loosen with a splash of broth or water when reheating gently on the stove over low heat until steaming. Avoid boiling after reheating to protect the miso flavour. Freeze for up to 2 months (the spinach softens further but the beans hold up well).",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalTime": "20 min",
+      "servings": 4,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "The Flavour Logic: Miso, Butter and Lemon",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this creamy miso butter beans recipe (20-minute skillet) plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "White miso brings salt, umami and a gentle sweetness in one ingredient, which is why this sauce needs so few components. Butter rounds the fermented edge and gives the broth body, while lemon juice added off the heat keeps the finish bright instead of heavy.",
+          "Butter beans matter here. Their large size and starchy centres release just enough starch into the broth to make the sauce cling, and their mild flavour lets the miso stay in front. It is a pantry dinner that tastes deliberately composed rather than improvised."
+        ]
+      },
+      {
+        "heading": "Technique Tips That Protect the Sauce",
+        "paragraphs": [
+          "Miso should never be boiled hard or added as a cold lump. Tempering it with hot broth first, as in step 4, dissolves it evenly and keeps its aroma intact. Keep the skillet at a bare simmer once the miso goes in."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Rinse canned beans to remove tinny canning liquid, but do not over-drain — a little clinging water helps the sauce emulsify.",
+          "Mash 6-8 beans against the side of the pan for a thicker, creamier sauce without adding cream.",
+          "Add spinach last and off the fiercest heat; it needs only residual warmth to wilt and stays green.",
+          "Season at the very end. Miso brands vary in saltiness, so the final taste decides."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas Beyond Toast",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Thick sourdough toast is the natural base, but the beans are equally good over steamed jasmine rice, soft polenta or buttered orzo. A fried or jammy boiled egg on top turns it into a complete brunch plate, with the yolk enriching the sauce.",
+          "For a fuller dinner, pair the skillet with a cucumber salad dressed in rice vinegar and sesame oil. The cool crunch and acidity balance the warm, buttery beans."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "Miso is the only specialty item, and a tub keeps for months in the fridge, so the rest of the list is weeknight basics."
+        ],
+        "bullets": [
+          "Pantry: 2 cans (15 oz) butter beans, low-sodium broth, white miso paste, olive oil, chili crisp or red pepper flakes, black pepper.",
+          "Dairy: unsalted butter.",
+          "Produce: shallot, garlic, baby spinach, lemon, chives or spring onions.",
+          "To serve: sourdough bread, rice or polenta."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "The beans and sauce reheat well, so this works for meal prep: portion over rice, refrigerate up to 4 days, and reheat gently with a splash of water. Add fresh lemon and chives after reheating to wake the flavours back up.",
+          "Variations: stir in 1 teaspoon grated fresh ginger with the garlic, swap spinach for chopped kale (simmer 3-4 minutes), or finish with toasted sesame seeds and a drizzle of sesame oil for a more pronounced Japanese-inspired profile."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Can I use red miso instead of white miso?",
+        "a": "Yes, but it is saltier and more intense. Start with 1 tablespoon red miso, taste, and add more only if needed. The sauce will be darker and less sweet."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Why does my sauce taste flat or too salty?",
+        "a": "Flat usually means it needs acid — add lemon juice a teaspoon at a time. Too salty means the miso or broth was strong; stir in a splash of water and a knob of butter, and use low-sodium broth next time."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Can I make this with dried butter beans?",
+        "a": "Yes. Cook 1 cup dried butter beans until tender (about 3 cups cooked), reserve some cooking liquid, and use 3/4 cup of it instead of broth for extra body."
+      },
+      {
+        "q": "Does it scale for meal prep?",
+        "a": "It doubles cleanly in a large skillet or Dutch oven. Keep the miso tempering step, and store portions without toast so the bread stays crisp."
       }
     ],
     "relatedSlugs": [
@@ -264,7 +382,7 @@
   {
     "slug": "crispy-garlic-chili-oil-noodles-15-minutes",
     "title": "Crispy Garlic Chili Oil Noodles (15 Minutes)",
-    "metaDescription": "Crispy Garlic Chili Oil Noodles (15 Minutes). Chewy noodles tossed in warm garlic, scallions, soy sauce, and chili crisp.",
+    "metaDescription": "Crispy garlic chili oil noodles in 15 minutes: springy wheat noodles tossed in hot chili oil with crisp garlic, soy, black vinegar and spring onions. Pantry-fast.",
     "category": "Quick 30 Minute Dinner Recipes",
     "categorySlug": "quick-30-minute-dinner-recipes",
     "readTime": "15 min total",
@@ -290,100 +408,158 @@
     "updatedAt": "2026-12-21",
     "image": "/images/crispy-garlic-chili-oil-noodles-15-minutes.webp",
     "imageAlt": "Editorial illustration card for Crispy Garlic Chili Oil Noodles (15 Minutes)",
-    "excerpt": "Chewy noodles tossed in warm garlic, scallions, soy sauce, and chili crisp.",
-    "intro": "Crispy Garlic Chili Oil Noodles (15 Minutes) gives you a complete, budget-friendly meal using pantry staples. Chewy noodles tossed in warm garlic, scallions, soy sauce, and chili crisp. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Springy noodles slicked in homemade crispy garlic chili oil with soy, black vinegar and spring onions — a 15-minute pantry dinner with real heat.",
+    "intro": "Crispy garlic chili oil noodles are built on one technique: pouring hot oil over garlic, chili flakes and aromatics so they sizzle, crisp and infuse the oil in seconds. Tossed through springy wheat noodles with soy sauce and black vinegar, the result is spicy, savoury and tangy with crunchy garlic in every bite. This research-based version keeps the ingredient list to pantry staples and the clock to 15 minutes.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "5 min",
-      "cookTime": "10 min",
-      "totalTime": "15 min",
-      "servings": 2,
       "estimatedCostPerServing": "$1.60",
       "estimatedProteinPerServing": "12g",
       "estimatedFibrePerServing": "4g",
       "ingredients": [
         {
+          "amount": 8,
+          "unit": "oz",
+          "item": "dried wheat noodles (lo mein, ramen without seasoning, or spaghetti)"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "neutral oil (avocado, grapeseed or vegetable)"
+        },
+        {
+          "amount": 6,
+          "unit": "cloves",
+          "item": "garlic, thinly sliced"
+        },
+        {
           "amount": 2,
           "unit": "tbsp",
-          "item": "olive oil or butter"
-        },
-        {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
-        },
-        {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "item": "chili flakes (Sichuan-style or crushed red pepper)"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "Sichuan peppercorns, lightly crushed (optional)"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "toasted sesame seeds"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "Chinese black vinegar (or rice vinegar)"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "toasted sesame oil"
+        },
+        {
+          "amount": 4,
+          "unit": "stalks",
+          "item": "spring onions, thinly sliced, whites and greens separated"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "reserved hot noodle cooking water"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Bring a large pot of water to a boil. Add the noodles and cook according to the package until just tender with a slight chew, usually 4-6 minutes. Reserve 1/2 cup cooking water, then drain.",
+        "While the noodles cook, put the sliced garlic, chili flakes, Sichuan peppercorns, sesame seeds and spring onion whites in a large heatproof bowl. Stir in the soy sauce, black vinegar and sugar.",
+        "Heat the neutral oil in a small saucepan over medium-high heat until it shimmers and a garlic slice sizzles immediately on contact, about 350°F (175°C) if you use a thermometer, 2-3 minutes.",
+        "Carefully pour the hot oil over the garlic-chili mixture. It will bubble vigorously — stand back. Stir once and let it sit 1 minute so the garlic crisps and the oil turns red.",
+        "Add the drained noodles to the bowl with the sesame oil and 1/4 cup reserved cooking water. Toss with tongs for 30-60 seconds until every strand is glossy and coated.",
+        "Taste and adjust: more vinegar for tang, a pinch more sugar to round the heat, or extra cooking water if the noodles clump.",
+        "Divide between two bowls, spoon any crispy garlic from the bottom over the top, and finish with spring onion greens. Serve immediately."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "No Chinese black vinegar? Use rice vinegar plus 1/2 teaspoon molasses or brown sugar for a similar dark tang.",
+        "Swap wheat noodles for rice noodles (soak or cook per package) or udon; keep the sauce quantities the same and add cooking water gradually.",
+        "For a milder bowl, cut the chili flakes to 2 teaspoons and add 1 teaspoon smoked paprika for colour without much heat."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "These noodles are best eaten immediately; the garlic softens as it sits. Leftovers keep in the fridge up to 2 days — reheat in a hot skillet with a splash of water for 2-3 minutes to revive the oil. Extra chili oil (without noodles) keeps refrigerated for up to 2 weeks; bring to room temperature before using. Do not freeze the finished noodles.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalTime": "15 min",
+      "servings": 2,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why Hot Oil Makes the Whole Dish",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this crispy garlic chili oil noodles (15 minutes) plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Pouring 350°F oil over raw garlic and chili does three jobs at once: it crisps the garlic, blooms the chili's colour and heat into the oil, and toasts the sesame seeds. The oil becomes the sauce, which is why the ingredient list can stay short without tasting thin.",
+          "Black vinegar is the balancing note. Its malty acidity cuts through the oil and soy so the bowl tastes bright and layered rather than simply spicy. Sugar is not there to sweeten so much as to round the sharp edges."
+        ]
+      },
+      {
+        "heading": "Technique Tips for Crisp Garlic, Not Burnt Garlic",
+        "paragraphs": [
+          "Garlic slices should be thin and even so they crisp at the same rate. If the oil is smoking heavily, it is too hot and the garlic will scorch and turn bitter — shimmering with an immediate sizzle is the target."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Use a heatproof bowl (metal or thick ceramic) for the hot-oil pour, and keep water away from the oil to prevent splattering.",
+          "Undercook the noodles by about 30 seconds; they finish softening as you toss them in the hot oil.",
+          "Reserved cooking water is starchy and helps the oil cling instead of pooling at the bottom.",
+          "Toss for a full 30-60 seconds. The emulsion forms while you toss, not before."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas and Add-Ins",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "On their own the noodles are a fast lunch; with a fried egg, blanched bok choy or a handful of edamame they become a fuller dinner. Leftover shredded chicken or crisp tofu cubes toss in well at the end.",
+          "A smashed cucumber salad with garlic and vinegar is the classic cooling side. The contrast of cold, crunchy cucumber against hot, oily noodles is what makes the meal feel complete."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "Once the pantry items are in the cupboard, this is a repeatable 15-minute dinner with almost no fresh shopping."
+        ],
+        "bullets": [
+          "Pantry: dried wheat noodles, neutral oil, chili flakes, Sichuan peppercorns (optional), sesame seeds, soy sauce, Chinese black vinegar, sugar, toasted sesame oil.",
+          "Produce: garlic, spring onions.",
+          "Optional add-ins: eggs, bok choy, edamame, cucumber."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "The chili oil itself is the make-ahead component: double the oil, garlic and chili quantities, store the extra in a clean jar in the fridge for up to 2 weeks, and spoon it over eggs, rice, dumplings or vegetables.",
+          "Variations: add 1 tablespoon peanut butter to the bowl before the oil pour for a creamy dan-dan-style sauce, or stir in 2 tablespoons chopped roasted peanuts at the end for crunch."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Can I use spaghetti instead of Asian wheat noodles?",
+        "a": "Yes. Spaghetti or linguine works well; cook until just al dente and toss exactly as written. The sauce clings best if you keep the reserved cooking water step."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Why did my garlic turn bitter?",
+        "a": "The oil was too hot or the garlic sat in it too long before tossing. Aim for shimmering oil around 350°F (175°C), pour, stir once, and add the noodles within a minute or two."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "How spicy is this, and how do I tone it down?",
+        "a": "With 2 tablespoons of standard chili flakes it is firmly spicy. Halve the flakes for medium heat, or use milder Korean gochugaru for colour and warmth with less burn."
+      },
+      {
+        "q": "Can I add protein to make it a full meal?",
+        "a": "Yes — a fried egg per bowl, 1 cup edamame, crisp tofu or leftover shredded chicken all work. Add them after tossing so the noodles stay glossy."
       }
     ],
     "relatedSlugs": [
@@ -395,7 +571,7 @@
   {
     "slug": "one-pan-marry-me-chickpeas-and-spinach",
     "title": "One-Pan Marry Me Chickpeas and Spinach",
-    "metaDescription": "One-Pan Marry Me Chickpeas and Spinach. Sun-dried tomato, garlic, and herb chickpea skillet with a velvety broth.",
+    "metaDescription": "One-pan marry me chickpeas and spinach: chickpeas simmered in a sun-dried tomato, garlic and cream sauce with Parmesan and basil. Vegetarian, 25 minutes.",
     "category": "Healthy Bean Recipes",
     "categorySlug": "healthy-bean-recipes",
     "readTime": "25 min total",
@@ -421,14 +597,10 @@
     "updatedAt": "2026-12-21",
     "image": "/images/one-pan-marry-me-chickpeas-and-spinach.webp",
     "imageAlt": "Editorial illustration card for One-Pan Marry Me Chickpeas and Spinach",
-    "excerpt": "Sun-dried tomato, garlic, and herb chickpea skillet with a velvety broth.",
-    "intro": "One-Pan Marry Me Chickpeas and Spinach gives you a complete, budget-friendly meal using pantry staples. Sun-dried tomato, garlic, and herb chickpea skillet with a velvety broth. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Chickpeas simmered in the famous marry-me sauce — sun-dried tomatoes, garlic, cream and Parmesan — with spinach wilted in, all in one pan.",
+    "intro": "Marry me chickpeas take the viral marry-me chicken sauce — sun-dried tomatoes, garlic, cream, Parmesan and basil — and swap the chicken for chickpeas that soak up the sauce beautifully. Everything happens in one pan in about 25 minutes, and the spinach wilts straight into the sauce at the end. This research-based vegetarian version is built for crusty bread, rice or pasta to catch every spoonful.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "10 min",
-      "cookTime": "15 min",
-      "totalTime": "25 min",
-      "servings": 4,
       "estimatedCostPerServing": "$1.85",
       "estimatedProteinPerServing": "15g",
       "estimatedFibrePerServing": "9g",
@@ -436,85 +608,157 @@
         {
           "amount": 2,
           "unit": "tbsp",
-          "item": "olive oil or butter"
-        },
-        {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
-        },
-        {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "item": "olive oil (or oil from the sun-dried tomato jar)"
         },
         {
           "amount": 1,
+          "unit": "small",
+          "item": "yellow onion, finely diced"
+        },
+        {
+          "amount": 4,
+          "unit": "cloves",
+          "item": "garlic, minced"
+        },
+        {
+          "amount": 0.5,
           "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "item": "sun-dried tomatoes in oil, drained and chopped"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "Italian seasoning"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "crushed red pepper flakes"
+        },
+        {
+          "amount": 2,
+          "unit": "cans (15 oz each)",
+          "item": "chickpeas, drained and rinsed"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "low-sodium vegetable broth"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "finely grated Parmesan, plus more to serve"
+        },
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "baby spinach (about 3 oz)"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "torn fresh basil leaves"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "fine salt, plus black pepper to taste"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Heat the olive oil in a large deep skillet over medium heat. Add the onion and cook 4-5 minutes until soft and translucent.",
+        "Add the garlic, sun-dried tomatoes, Italian seasoning, smoked paprika and red pepper flakes. Cook 1-2 minutes, stirring, until the oil turns orange-red and fragrant.",
+        "Add the chickpeas and vegetable broth. Simmer 6-8 minutes, stirring occasionally, until the broth reduces by about half and the chickpeas are hot through.",
+        "Reduce the heat to low and stir in the heavy cream and Parmesan. Simmer gently 2-3 minutes — do not boil hard — until the sauce thickens enough to coat the back of a spoon.",
+        "Fold in the spinach a handful at a time and cook 1-2 minutes until just wilted. Season with salt and black pepper to taste.",
+        "Remove from the heat, scatter with torn basil and extra Parmesan, and serve over rice, pasta or with crusty bread."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap heavy cream for full-fat coconut milk or a cashew cream for a dairy-free sauce; add 1 teaspoon lemon juice to balance the coconut sweetness.",
+        "Use white beans or butter beans instead of chickpeas for a softer, creamier texture with the same timing.",
+        "Replace spinach with chopped kale: add it with the broth in step 3 so it has 6-8 minutes to tenderise."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Refrigerate in an airtight container for up to 4 days. Reheat gently on the stove over low heat with a splash of broth or water until steaming; avoid a hard boil so the cream sauce does not split. Freezes for up to 2 months, though the spinach darkens — stir in fresh spinach and basil after thawing and reheating.",
+      "prepTime": "10 min",
+      "cookTime": "15 min",
+      "totalTime": "25 min",
+      "servings": 4,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why Chickpeas Work in Marry-Me Sauce",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this one-pan marry me chickpeas and spinach plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "The marry-me sauce is rich, tangy and garlicky, and it needs a base that can stand up to it. Chickpeas keep their shape, offer a firm bite against the cream, and their nutty flavour pairs naturally with sun-dried tomato and Parmesan.",
+          "Sun-dried tomatoes do double duty: concentrated tomato sweetness plus the seasoned oil they are packed in. Using that oil to start the pan, as suggested in the ingredients, layers flavour before anything else goes in."
+        ]
+      },
+      {
+        "heading": "Technique Tips for a Silky, Unsplit Sauce",
+        "paragraphs": [
+          "Cream sauces split when they boil hard, especially with acidic tomato in the pan. Keep the heat low after the cream goes in and let the Parmesan melt gradually while stirring."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Chop sun-dried tomatoes small so their flavour distributes instead of landing in chewy chunks.",
+          "Reduce the broth before adding cream; a watery base makes a thin sauce no amount of Parmesan can fix.",
+          "Grate Parmesan finely and add it off a rolling boil so it melts smoothly instead of clumping.",
+          "Add basil at the end, off the heat, to keep its colour and aroma."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "How to Serve It",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Spooned over buttered orzo, jasmine rice or mashed potatoes, the sauce has something to soak into. With crusty bread it eats like a skillet dip for a lighter dinner, and over toasted sourdough with a fried egg it works for brunch.",
+          "A lemony arugula salad or roasted broccoli on the side gives the plate freshness and contrast against the creamy sauce."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "Most of this is pantry and fridge staples; the sun-dried tomatoes and basil are the two items to check before you start."
+        ],
+        "bullets": [
+          "Pantry: 2 cans (15 oz) chickpeas, sun-dried tomatoes in oil, low-sodium vegetable broth, olive oil, Italian seasoning, smoked paprika, red pepper flakes.",
+          "Dairy: heavy cream, Parmesan.",
+          "Produce: onion, garlic, baby spinach, fresh basil.",
+          "To serve: rice, orzo, pasta or crusty bread."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "This reheats well, so it suits meal prep over rice for up to 4 days. Store the basil separately and add it fresh. If the sauce thickens in the fridge, a splash of broth while reheating brings it back.",
+          "Variations: stir in sliced mushrooms with the onion, add a pinch of nutmeg to the cream for warmth, or finish with a squeeze of lemon and extra chili flakes for a brighter, spicier plate."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Can I use dried chickpeas?",
+        "a": "Yes. Cook 1 cup dried chickpeas until tender (about 3 cups cooked) and use them as written. Their cooking liquid can replace part of the broth for extra body."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Why did my cream sauce split?",
+        "a": "It likely boiled after the cream went in. Keep it at a gentle simmer, add Parmesan gradually, and reheat leftovers slowly with a splash of liquid."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Is this dish spicy?",
+        "a": "Only mildly — the 1/4 teaspoon red pepper flakes adds warmth, not real heat. Double it for a spicier sauce or leave it out entirely."
+      },
+      {
+        "q": "How do I make it higher in protein?",
+        "a": "Serve over quinoa instead of rice, stir in extra Parmesan, or add a jammy egg on top. Greek yogurt stirred in off the heat also adds protein, though it changes the sauce texture slightly."
       }
     ],
     "relatedSlugs": [
@@ -526,7 +770,7 @@
   {
     "slug": "25-minute-lemon-herb-chicken-rice-skillet",
     "title": "25-Minute Lemon Herb Chicken & Rice Skillet",
-    "metaDescription": "25-Minute Lemon Herb Chicken & Rice Skillet. One-skillet diced chicken breast, jasmine rice, lemon zest, and thyme.",
+    "metaDescription": "Lemon herb chicken and rice skillet: golden chicken thighs over lemony herbed rice with peas, cooked in one pan. Bright, weeknight-easy, about 30 minutes total.",
     "category": "Quick 30 Minute Dinner Recipes",
     "categorySlug": "quick-30-minute-dinner-recipes",
     "readTime": "30 min total",
@@ -552,100 +796,169 @@
     "updatedAt": "2026-12-21",
     "image": "/images/25-minute-lemon-herb-chicken-rice-skillet.webp",
     "imageAlt": "Editorial illustration card for 25-Minute Lemon Herb Chicken & Rice Skillet",
-    "excerpt": "One-skillet diced chicken breast, jasmine rice, lemon zest, and thyme.",
-    "intro": "25-Minute Lemon Herb Chicken & Rice Skillet gives you a complete, budget-friendly meal using pantry staples. One-skillet diced chicken breast, jasmine rice, lemon zest, and thyme. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Golden chicken thighs nestled over lemony, herbed rice with peas — one pan, bright flavours, about 30 minutes from start to table.",
+    "intro": "This lemon herb chicken and rice skillet is the one-pan dinner formula that never gets old: chicken seared until golden, rice cooked in the same pan so it absorbs the chicken juices, and lemon plus herbs stirred through at the end so everything tastes fresh. The title says 25 minutes of active cooking rhythm; plan about 30 minutes total including resting. This research-based version uses boneless thighs, which stay juicy and forgive a minute or two of timing.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "10 min",
-      "cookTime": "20 min",
-      "totalTime": "30 min",
-      "servings": 4,
       "estimatedCostPerServing": "$2.75",
       "estimatedProteinPerServing": "30g",
       "estimatedFibrePerServing": "3g",
       "ingredients": [
         {
-          "amount": 2,
-          "unit": "tbsp",
-          "item": "olive oil or butter"
-        },
-        {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
-        },
-        {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "boneless, skinless chicken thighs (about 6 thighs)"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "fine salt, divided"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "paprika"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "small",
+          "item": "yellow onion, finely diced"
+        },
+        {
+          "amount": 3,
+          "unit": "cloves",
+          "item": "garlic, minced"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "long-grain white rice, rinsed"
+        },
+        {
+          "amount": 2.75,
+          "unit": "cups",
+          "item": "low-sodium chicken broth"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "frozen peas"
+        },
+        {
+          "amount": 1,
+          "unit": "whole",
+          "item": "lemon, zested and juiced (about 3 tbsp juice)"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "chopped fresh parsley or dill, plus more to serve"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Pat the chicken thighs dry and season both sides with 1/2 teaspoon salt, the black pepper, garlic powder, oregano and paprika.",
+        "Heat the olive oil in a large deep skillet with a lid over medium-high heat. Sear the chicken 4-5 minutes per side until deeply golden (it will finish cooking with the rice). Transfer to a plate.",
+        "Reduce the heat to medium. In the same pan, cook the onion 3-4 minutes until soft, scraping up the browned bits. Add the garlic and cook 30 seconds.",
+        "Stir in the rinsed rice and toast 1 minute until the grains look glossy and slightly translucent at the edges.",
+        "Pour in the chicken broth and remaining 1/2 teaspoon salt, stir once, then nestle the chicken and any juices back on top of the rice. Cover, reduce to low, and cook 15 minutes without lifting the lid.",
+        "Scatter the frozen peas over the top, cover again, and cook 3-5 more minutes until the rice is tender, the peas are hot, and the chicken reaches 165°F (74°C) internally.",
+        "Remove from the heat and rest, covered, 5 minutes. Stir the lemon zest, lemon juice and herbs through the rice around the chicken, fluff with a fork, and serve."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Boneless chicken breasts work too: pound to an even 3/4-inch thickness, sear 3-4 minutes per side, and check for 165°F (74°C) — breasts dry out faster than thighs.",
+        "Swap long-grain rice for jasmine rice with the same liquid; brown rice needs about 20 extra minutes and 1/2 cup more broth.",
+        "Use chopped dill instead of parsley for a more Greek-leaning flavour, or add 1/2 cup crumbled feta at serving."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Refrigerate chicken and rice together in an airtight container for up to 3-4 days (cool within 2 hours). Reheat covered in the microwave or in a skillet with a splash of broth until steaming and the chicken reaches 165°F (74°C). Freeze for up to 2 months; thaw overnight in the fridge. Add fresh lemon and herbs after reheating.",
+      "prepTime": "10 min",
+      "cookTime": "20 min",
+      "totalTime": "30 min",
+      "servings": 4,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why One-Pan Chicken and Rice Tastes Bigger Than Its Ingredients",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this 25-minute lemon herb chicken & rice skillet plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Cooking the rice in the same pan as the seared chicken means the grains absorb broth plus the browned, savoury fond left from the chicken. That is flavour you cannot get from plain steamed rice, and it costs no extra effort.",
+          "Lemon is added at the end on purpose. Cooked lemon juice turns dull and bitter; fresh zest and juice stirred through hot rice stay bright and make the herbs taste greener."
+        ]
+      },
+      {
+        "heading": "Technique Tips for Fluffy Rice and Juicy Chicken",
+        "paragraphs": [
+          "Rinsing the rice removes surface starch and keeps the grains separate. Toasting the rinsed rice in oil for a minute before adding broth adds a light nuttiness and further helps the texture."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Dry chicken sears; wet chicken steams. Pat thighs thoroughly before seasoning.",
+          "Do not lift the lid during the 15-minute rice cook — escaping steam is the usual cause of crunchy rice.",
+          "If the rice is tender but wet at the end, rest it covered 5 minutes; it absorbs the last moisture as it sits.",
+          "Always verify 165°F (74°C) in the thickest part of the chicken with a thermometer."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "The skillet is a complete meal as written, but a cucumber-tomato salad, tzatziki or a handful of olives pushes it toward a Mediterranean plate. Warm pita on the side is good for scooping up the lemony rice.",
+          "For meal prep, portion chicken over rice with extra peas and a lemon wedge in each container. The flavours hold up well for lunches through the week."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "A short list built on fridge and pantry basics; the lemon and fresh herbs are what make it taste fresh."
+        ],
+        "bullets": [
+          "Meat: 1 1/2 lb boneless, skinless chicken thighs.",
+          "Pantry: long-grain white rice, low-sodium chicken broth, olive oil, garlic powder, dried oregano, paprika, salt, black pepper.",
+          "Produce: onion, garlic, lemon, fresh parsley or dill.",
+          "Freezer: frozen peas."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "You can season the chicken up to a day ahead and refrigerate it; the salt and spices act as a light dry brine and improve browning. The finished dish also reheats well, making it a solid Sunday-cook option.",
+          "Variations: stir in a handful of baby spinach with the peas, swap peas for chopped asparagus in spring, or add 1/2 teaspoon turmeric with the rice for golden colour and warmth."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Can I use chicken breasts instead of thighs?",
+        "a": "Yes. Pound breasts to an even thickness, sear 3-4 minutes per side, and make sure they reach 165°F (74°C). They are leaner, so avoid overcooking during the rice stage."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Why is my rice crunchy or mushy?",
+        "a": "Crunchy rice usually means the lid was lifted or the heat was too high and liquid evaporated. Mushy rice means too much liquid or unrinsed rice. Keep the 1.5 cups rice to 2.75 cups broth ratio, rinse, and rest before fluffing."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Can I make this with brown rice?",
+        "a": "Yes, with adjustments: use 3.25 cups broth and cook covered about 35-40 minutes total, adding the chicken back for the last 15 minutes so it does not overcook."
+      },
+      {
+        "q": "How do I scale it for two or for eight?",
+        "a": "Halve everything in a smaller skillet for two. For eight, double in a large Dutch oven and sear the chicken in two batches so it browns instead of steaming."
       }
     ],
     "relatedSlugs": [
@@ -657,7 +970,7 @@
   {
     "slug": "whipped-feta-roasted-tomato-dip",
     "title": "Whipped Feta & Roasted Tomato Dip",
-    "metaDescription": "Whipped Feta & Roasted Tomato Dip. Blistered cherry tomatoes spooned over whipped feta and Greek yogurt.",
+    "metaDescription": "Whipped feta and roasted tomato dip: salty whipped feta topped with jammy roasted cherry tomatoes, garlic and honey. A 25-minute appetizer for pita and crostini.",
     "category": "Viral Easy Recipes to Try",
     "categorySlug": "viral-easy-recipes-to-try",
     "readTime": "25 min total",
@@ -683,100 +996,154 @@
     "updatedAt": "2026-12-21",
     "image": "/images/whipped-feta-roasted-tomato-dip.webp",
     "imageAlt": "Editorial illustration card for Whipped Feta & Roasted Tomato Dip",
-    "excerpt": "Blistered cherry tomatoes spooned over whipped feta and Greek yogurt.",
-    "intro": "Whipped Feta & Roasted Tomato Dip gives you a complete, budget-friendly meal using pantry staples. Blistered cherry tomatoes spooned over whipped feta and Greek yogurt. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Cloud-whipped feta under jammy roasted cherry tomatoes with garlic, thyme and a drizzle of honey — a 25-minute dip built for warm pita.",
+    "intro": "Whipped feta and roasted tomato dip works because of contrast: cool, salty, lemony feta whipped until it spreads like frosting, topped with hot cherry tomatoes roasted until they slump and sweeten. It looks like a restaurant appetizer and takes about 25 minutes, most of it oven time. This research-based version keeps the feta base simple so the tomatoes stay the headline.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "10 min",
-      "cookTime": "15 min",
-      "totalTime": "25 min",
-      "servings": 6,
       "estimatedCostPerServing": "$1.45",
       "estimatedProteinPerServing": "9g",
       "estimatedFibrePerServing": "2g",
       "ingredients": [
         {
           "amount": 2,
+          "unit": "cups",
+          "item": "cherry tomatoes (about 12 oz)"
+        },
+        {
+          "amount": 3,
           "unit": "tbsp",
-          "item": "olive oil or butter"
+          "item": "olive oil, divided"
         },
         {
           "amount": 3,
           "unit": "cloves",
-          "item": "garlic, finely minced"
+          "item": "garlic, thinly sliced"
         },
         {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "amount": 4,
+          "unit": "sprigs",
+          "item": "fresh thyme, or 1/2 tsp dried thyme"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "fine salt, divided, plus black pepper"
+        },
+        {
+          "amount": 8,
+          "unit": "oz",
+          "item": "block feta cheese, drained"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "plain Greek yogurt (2% or whole)"
         },
         {
           "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "unit": "tbsp",
+          "item": "fresh lemon juice, plus zest of 1/2 lemon"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "honey, plus more for drizzling"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "crushed red pepper flakes (optional)"
+        },
+        {
+          "amount": 6,
+          "unit": "pieces",
+          "item": "warm pita, crostini or flatbread, for serving"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Heat the oven to 425°F (220°C). Toss the cherry tomatoes with 2 tablespoons olive oil, the sliced garlic, thyme, 1/4 teaspoon salt and black pepper on a rimmed baking sheet.",
+        "Roast 15-18 minutes, shaking the pan once, until the tomatoes burst, slump and caramelise at the edges and the garlic turns golden.",
+        "While the tomatoes roast, add the feta, Greek yogurt, lemon juice, lemon zest, honey and remaining 1 tablespoon olive oil to a food processor. Blend 1-2 minutes, scraping down once, until completely smooth and fluffy.",
+        "Taste the whipped feta — feta brands vary in saltiness, so add the remaining 1/4 teaspoon salt only if needed. Add a spoonful more yogurt if it feels too thick to spread.",
+        "Spread the whipped feta in swoops on a shallow plate or bowl, making a shallow well in the centre.",
+        "Spoon the hot roasted tomatoes and their pan juices over the feta. Finish with a drizzle of honey, red pepper flakes if using, and extra thyme leaves.",
+        "Serve immediately with warm pita or crostini while the tomatoes are still warm against the cool feta."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap Greek yogurt for cream cheese (4 oz) for a richer, firmer whip that holds swoops longer on a buffet.",
+        "Use goat cheese instead of feta for a tangier, softer dip; reduce the lemon juice to 2 teaspoons.",
+        "Out of season, roast halved Roma tomatoes cut-side up for 20-25 minutes, or use a 14 oz can of cherry tomatoes, drained, roasted until jammy."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Store whipped feta and roasted tomatoes separately in airtight containers in the fridge for up to 4 days. Bring the feta to room temperature and re-whip briefly with a spoon; reheat tomatoes in a 400°F (200°C) oven for 6-8 minutes or serve at room temperature. Do not freeze the whipped feta — it turns grainy.",
+      "prepTime": "10 min",
+      "cookTime": "15 min",
+      "totalTime": "25 min",
+      "servings": 6,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why Warm Tomatoes on Cool Feta Works",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this whipped feta & roasted tomato dip plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Roasting concentrates cherry tomatoes: their water evaporates, sugars caramelise, and the garlic mellows into the oil. Spooned hot over cool whipped feta, they create a temperature and texture contrast that makes a simple dip feel composed.",
+          "The honey and lemon are small but load-bearing. Honey echoes the tomatoes' sweetness and softens feta's salt; lemon keeps the rich base tasting fresh rather than heavy."
+        ]
+      },
+      {
+        "heading": "Technique Tips for Truly Whipped Feta",
+        "paragraphs": [
+          "Block feta whips far better than pre-crumbled feta, which contains anti-caking agents and stays grainy. Drain it well so the dip does not weep."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Blend a full 1-2 minutes. Under-blended feta is crumbly; properly whipped feta looks like frosting.",
+          "If the mixture will not come together, add yogurt 1 tablespoon at a time — not water, which thins the flavour.",
+          "Roast tomatoes in a single layer with space around them; crowding steams them instead of caramelising.",
+          "Salt in stages. Feta plus roasted tomato juices can overshoot quickly."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Warm pita triangles and crostini are the standard vehicles, but cucumber rounds, endive leaves and seeded crackers all work for a lighter spread. The dip also doubles as a sauce: spoon leftovers over grilled chicken, roasted potatoes or pasta.",
+          "For a party board, set the plate in the centre with olives, marinated artichokes and sliced baguette around it. The swooped feta and glossy tomatoes need no other decoration."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "A short appetizer list; the feta block and cherry tomatoes are the two items worth choosing carefully."
+        ],
+        "bullets": [
+          "Dairy: 8 oz block feta, plain Greek yogurt.",
+          "Produce: cherry tomatoes (12 oz), garlic, fresh thyme, lemon.",
+          "Pantry: olive oil, honey, salt, black pepper, red pepper flakes.",
+          "Bakery: pita, flatbread or baguette for crostini."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "Both components keep up to 4 days refrigerated separately, which makes this a strong make-ahead appetizer: whip the feta, roast the tomatoes, and assemble in two minutes when guests arrive. Rewarm the tomatoes so the contrast survives.",
+          "Variations: add chopped Kalamata olives and cucumber for a Greek-leaning version, swap thyme for basil in summer, or stir 1 teaspoon harissa into the tomato oil before roasting for heat."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Why is my whipped feta grainy?",
+        "a": "Pre-crumbled feta or under-blending is usually the cause. Use block feta, drain it, and blend 1-2 full minutes with the yogurt until it looks like frosting."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Can I make this without a food processor?",
+        "a": "Yes. Mash the feta very finely with a fork, then whisk in the yogurt, lemon and oil vigorously for 2-3 minutes. It will be slightly less airy but still spreadable."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Can I serve it at room temperature?",
+        "a": "Yes — the dip is good warm or at room temperature. Assemble just before serving either way so the tomato juices do not thin the feta."
+      },
+      {
+        "q": "How do I scale it for a party?",
+        "a": "Double everything and spread on a large platter; roast the tomatoes on two sheets so they caramelise instead of steaming. It serves 10-12 as an appetizer."
       }
     ],
     "relatedSlugs": [
@@ -788,7 +1155,7 @@
   {
     "slug": "creamy-tomato-tortellini-soup-30-minutes",
     "title": "Creamy Tomato Tortellini Soup (30 Minutes)",
-    "metaDescription": "Creamy Tomato Tortellini Soup (30 Minutes). Cheese tortellini simmered in crushed tomatoes, basil, and vegetable broth.",
+    "metaDescription": "Creamy tomato tortellini soup: cheese tortellini simmered in a garlicky tomato-cream broth with spinach and Parmesan. Cozy, one pot, ready in about 25 minutes.",
     "category": "Cozy Comfort Food Recipes",
     "categorySlug": "cozy-comfort-food-recipes",
     "readTime": "25 min total",
@@ -814,100 +1181,169 @@
     "updatedAt": "2026-12-21",
     "image": "/images/creamy-tomato-tortellini-soup-30-minutes.webp",
     "imageAlt": "Editorial illustration card for Creamy Tomato Tortellini Soup (30 Minutes)",
-    "excerpt": "Cheese tortellini simmered in crushed tomatoes, basil, and vegetable broth.",
-    "intro": "Creamy Tomato Tortellini Soup (30 Minutes) gives you a complete, budget-friendly meal using pantry staples. Cheese tortellini simmered in crushed tomatoes, basil, and vegetable broth. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Cheese tortellini in a garlicky tomato-cream broth with spinach and Parmesan — a cozy one-pot soup ready in about 25 minutes.",
+    "intro": "Creamy tomato tortellini soup is the weeknight answer to tomato soup and grilled cheese: a rich tomato broth, pillowy cheese tortellini cooking right in the pot, and spinach wilted in at the end. It uses one pot, mostly pantry ingredients, and lands on the table in about 25 minutes. This research-based version keeps the cream modest so the tomato flavour stays in front.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "5 min",
-      "cookTime": "20 min",
-      "totalTime": "25 min",
-      "servings": 4,
       "estimatedCostPerServing": "$2.30",
       "estimatedProteinPerServing": "14g",
-      "estimatedFibrePerServing": "4g",
+      "estimatedFibrePerServing": "5g",
       "ingredients": [
         {
-          "amount": 2,
+          "amount": 1,
           "unit": "tbsp",
-          "item": "olive oil or butter"
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "small",
+          "item": "yellow onion, finely diced"
+        },
+        {
+          "amount": 2,
+          "unit": "medium",
+          "item": "carrots, finely diced (about 1 cup)"
         },
         {
           "amount": 3,
           "unit": "cloves",
-          "item": "garlic, finely minced"
+          "item": "garlic, minced"
         },
         {
           "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "unit": "tbsp",
+          "item": "tomato paste"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "Italian seasoning, plus 1/4 tsp crushed red pepper flakes (optional)"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 1,
+          "unit": "can (28 oz)",
+          "item": "crushed tomatoes"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "low-sodium vegetable or chicken broth"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "sugar (optional, to balance acidity)"
+        },
+        {
+          "amount": 9,
+          "unit": "oz",
+          "item": "refrigerated cheese tortellini (about 2 cups)"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "baby spinach (about 2 oz)"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "finely grated Parmesan, plus more to serve"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "fine salt, plus black pepper to taste"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Heat the olive oil in a large pot or Dutch oven over medium heat. Add the onion and carrots and cook 5-6 minutes until softened.",
+        "Add the garlic, tomato paste, Italian seasoning and red pepper flakes. Cook 1-2 minutes, stirring, until the tomato paste darkens to a brick red.",
+        "Pour in the crushed tomatoes and broth, add the sugar if using, and stir well, scraping the bottom. Bring to a boil, then reduce to a simmer for 8-10 minutes so the flavours meld.",
+        "Add the tortellini and simmer according to the package, usually 4-6 minutes, until tender and floating. Stir occasionally so they do not stick.",
+        "Reduce the heat to low. Stir in the heavy cream and Parmesan until melted and the broth turns a creamy orange-pink. Do not boil hard after adding cream.",
+        "Fold in the spinach and cook 1 minute until just wilted. Season with salt and black pepper to taste.",
+        "Ladle into bowls and finish with extra Parmesan and a drizzle of olive oil. Serve with crusty bread or grilled cheese for dipping."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap cheese tortellini for spinach-ricotta or chicken tortellini with the same timing; frozen tortellini needs 2-3 extra minutes.",
+        "Replace heavy cream with half-and-half or full-fat coconut milk; the soup will be slightly thinner but still rich.",
+        "Use kale instead of spinach: add it with the tortellini so it gets 4-6 minutes to tenderise."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Refrigerate in an airtight container for up to 4 days. The tortellini will absorb broth and soften as it sits, so loosen leftovers with extra broth when reheating gently on the stove until steaming (avoid a hard boil). For meal prep, freeze the tomato broth base without tortellini or cream for up to 3 months, then cook fresh tortellini in it when serving.",
+      "prepTime": "5 min",
+      "cookTime": "20 min",
+      "totalTime": "25 min",
+      "servings": 4,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "The Flavour Balance: Tomato First, Cream Second",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this creamy tomato tortellini soup (30 minutes) plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "A good creamy tomato soup tastes like tomatoes enriched with cream, not cream tinted pink. Frying the tomato paste until it darkens builds a deep, savoury base, and the modest 1/2 cup of cream rounds the acidity without muting it.",
+          "Carrots are the quiet sweetener. Finely diced and softened with the onion, they balance the canned tomatoes' sharpness so you may not need the optional sugar at all."
+        ]
+      },
+      {
+        "heading": "Technique Tips for Perfect Tortellini in Soup",
+        "paragraphs": [
+          "Refrigerated tortellini cooks fast and keeps cooking in hot broth. Pull the soup off the heat as soon as the pasta is tender, especially if you plan leftovers."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Stir the pot right after adding tortellini and once midway; the pasta sinks and sticks to the base.",
+          "Salt at the end: broth, canned tomatoes and Parmesan all bring sodium, so final seasoning is the accurate moment.",
+          "If the soup tastes sharp, a pinch of sugar or an extra splash of cream fixes acidity better than more salt.",
+          "Add spinach last and barely cook it — bright green leaves look and taste fresher than olive-drab ones."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Grilled cheese sandwiches or garlic toast for dunking are the classic pairing. A simple Caesar or green salad makes it a fuller dinner, and a spoonful of pesto swirled into each bowl adds a fresh, herby top note.",
+          "For a heartier bowl, stir in a can of drained white beans with the tortellini, or top with shredded rotisserie chicken. Both stretch the soup without changing its character."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "Pantry and freezer staples carry this soup; the tortellini and spinach are the fresh items to grab."
+        ],
+        "bullets": [
+          "Pantry: olive oil, tomato paste, Italian seasoning, red pepper flakes, 1 can (28 oz) crushed tomatoes, low-sodium broth, sugar.",
+          "Refrigerated: 9 oz cheese tortellini, heavy cream, Parmesan.",
+          "Produce: onion, carrots, garlic, baby spinach.",
+          "To serve: crusty bread or sandwich bread and cheese for grilled cheese."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "The broth base (through step 3) keeps 4 days refrigerated or 3 months frozen, so you can cook tortellini fresh in it on a busy night in under 10 minutes. That split is the best route for meal prep because the pasta stays firm.",
+          "Variations: add Italian sausage crumbled and browned with the onion, stir in sun-dried tomatoes for intensity, or finish with fresh basil and a spoonful of ricotta on each bowl."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Can I use frozen tortellini?",
+        "a": "Yes. Add it straight from frozen and simmer 6-8 minutes, or per the package, until tender. You may need an extra 1/2 cup broth as frozen pasta absorbs more."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Why did my soup thicken so much overnight?",
+        "a": "Tortellini keeps absorbing broth in the fridge. Reheat with extra broth or water a splash at a time until it returns to soup consistency."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "How do I make it dairy-free?",
+        "a": "Use full-fat coconut milk instead of cream, skip the Parmesan or use a dairy-free alternative, and choose a dairy-free filled pasta. Add a squeeze of lemon at the end."
+      },
+      {
+        "q": "Can I double it for a crowd?",
+        "a": "Yes, in a large Dutch oven. Keep the tortellini timing the same, and add the cream and spinach only to the portion you are serving if you expect leftovers."
       }
     ],
     "relatedSlugs": [
@@ -919,7 +1355,7 @@
   {
     "slug": "sheet-pan-hot-honey-salmon-bites",
     "title": "Sheet Pan Hot Honey Salmon Bites",
-    "metaDescription": "Sheet Pan Hot Honey Salmon Bites. Bite-sized salmon cubes roasted with smoked paprika and drizzled with warm honey.",
+    "metaDescription": "Sheet pan hot honey salmon bites: cubed salmon roasted at high heat with a hot honey glaze, served over rice with cucumber. Crispy edges, 22 minutes total.",
     "category": "Quick 30 Minute Dinner Recipes",
     "categorySlug": "quick-30-minute-dinner-recipes",
     "readTime": "22 min total",
@@ -945,100 +1381,168 @@
     "updatedAt": "2026-12-21",
     "image": "/images/sheet-pan-hot-honey-salmon-bites.webp",
     "imageAlt": "Editorial illustration card for Sheet Pan Hot Honey Salmon Bites",
-    "excerpt": "Bite-sized salmon cubes roasted with smoked paprika and drizzled with warm honey.",
-    "intro": "Sheet Pan Hot Honey Salmon Bites gives you a complete, budget-friendly meal using pantry staples. Bite-sized salmon cubes roasted with smoked paprika and drizzled with warm honey. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Cubed salmon roasted until the edges crisp, glazed with hot honey and served over rice with cucumber — sweet, spicy and ready in 22 minutes.",
+    "intro": "Sheet pan hot honey salmon bites take the viral salmon-bite format — salmon cut into cubes so more surface area crisps and catches glaze — and keep it to one pan and about 22 minutes. Hot honey brings sweetness and heat in a single drizzle, and serving the bites over rice with cucumber turns a snackable idea into dinner. This research-based version roasts hot and fast so the centres stay tender.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "10 min",
-      "cookTime": "12 min",
-      "totalTime": "22 min",
-      "servings": 4,
       "estimatedCostPerServing": "$3.90",
       "estimatedProteinPerServing": "28g",
-      "estimatedFibrePerServing": "1g",
+      "estimatedFibrePerServing": "2g",
       "ingredients": [
         {
-          "amount": 2,
-          "unit": "tbsp",
-          "item": "olive oil or butter"
-        },
-        {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
-        },
-        {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "skinless salmon fillet, cut into 1-inch cubes"
         },
         {
           "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "unit": "tbsp",
+          "item": "olive oil"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "smoked paprika"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "fine salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "honey"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "hot sauce (such as Frank's or sriracha), plus more to taste"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "crushed red pepper flakes (optional)"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lime or lemon juice"
+        },
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "cooked jasmine rice, for serving"
+        },
+        {
+          "amount": 1,
+          "unit": "small",
+          "item": "cucumber, thinly sliced"
+        },
+        {
+          "amount": 2,
+          "unit": "stalks",
+          "item": "spring onions, sliced"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "toasted sesame seeds"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Heat the oven to 425°F (220°C) and line a large rimmed sheet pan with parchment paper.",
+        "Pat the salmon cubes very dry with paper towels. Toss in a bowl with the olive oil, smoked paprika, garlic powder, salt and black pepper until evenly coated.",
+        "Spread the salmon on the pan in a single layer with space between pieces — crowding steams the fish and prevents crisp edges.",
+        "Roast 8-10 minutes, until the salmon is opaque, the edges are lightly crisped, and the thickest pieces reach 145°F (63°C) internally.",
+        "While the salmon roasts, warm the honey, hot sauce and red pepper flakes in a small saucepan over low heat for 1-2 minutes until runny. Remove from the heat and stir in the lime juice.",
+        "Drizzle about two-thirds of the hot honey over the roasted salmon and toss gently on the pan. Return to the oven for 1-2 minutes so the glaze sets and turns glossy — watch closely, honey burns fast.",
+        "Serve over jasmine rice with cucumber slices, spring onions, sesame seeds and the remaining hot honey at the table."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Make your own hot honey any time with the honey, hot sauce and flakes above; store-bought hot honey can replace all three — use 1/4 cup, warmed.",
+        "Swap salmon for firm tofu cubes (pressed dry) or chicken breast cubes; chicken must reach 165°F (74°C) and needs 12-15 minutes.",
+        "Serve over quinoa, cauliflower rice or in lettuce cups instead of jasmine rice for a lighter plate."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Refrigerate leftover salmon in an airtight container for up to 2 days (seafood keeps for a shorter window than other leftovers). Reheat in a 350°F (175°C) oven for 6-8 minutes until warmed through; the microwave works but softens the crisp edges. Store rice and cucumber separately. Freezing cooked salmon bites is not recommended — the texture turns dry.",
+      "prepTime": "10 min",
+      "cookTime": "12 min",
+      "totalTime": "22 min",
+      "servings": 4,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why Cubes Beat a Whole Fillet Here",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this sheet pan hot honey salmon bites plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Cutting salmon into 1-inch cubes multiplies the surface area, so more of each bite gets seasoned, crisped and glazed. That is the whole appeal of the bites format: no plain interior, every piece carries the hot honey.",
+          "High heat for a short time is the other half. At 425°F the edges brown before the centres dry out, and the glaze goes on at the end so the honey caramelises instead of scorching."
+        ]
+      },
+      {
+        "heading": "Technique Tips for Crisp Edges and Tender Centres",
+        "paragraphs": [
+          "Dry fish browns; wet fish steams. Patting the cubes dry and spacing them on the pan are the two steps that decide whether you get crisp edges."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Use skinless salmon so every side can crisp; ask the fish counter to remove the skin if needed.",
+          "Do not glaze before roasting — honey under 10 minutes of high heat burns and turns bitter.",
+          "Check doneness at 8 minutes. Salmon goes from tender to dry quickly, and carryover heat finishes the job.",
+          "A squeeze of lime in the glaze keeps the sweetness from tasting flat."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Over jasmine rice with cucumber, this eats like a salmon rice bowl. Add avocado, edamame or pickled onions to build it out, or tuck the bites into warm tortillas with slaw for hot honey salmon tacos.",
+          "A cooling element helps: cucumber, a yogurt-lime drizzle or a simple slaw balances the sweet heat. Keep extra hot honey at the table for people who want more."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "Salmon is the splurge; everything else is pantry, produce or a bag of rice."
+        ],
+        "bullets": [
+          "Seafood: 1 1/2 lb skinless salmon fillet.",
+          "Pantry: olive oil, smoked paprika, garlic powder, honey, hot sauce, red pepper flakes, sesame seeds, jasmine rice.",
+          "Produce: lime or lemon, cucumber, spring onions."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "The hot honey keeps for weeks at room temperature in a sealed jar, and the salmon can be cubed and seasoned up to 4 hours ahead (refrigerated). Roasting itself is best done fresh — the crisp edges are the point.",
+          "Variations: swap smoked paprika for Cajun seasoning, add 1 teaspoon soy sauce to the glaze for a savoury edge, or finish with chopped cilantro and a drizzle of spicy mayo."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "How do I know the salmon is done?",
+        "a": "The cubes should be opaque and flake easily, and the thickest piece should read 145°F (63°C) on a thermometer — the USDA-recommended temperature for fish."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Can I use frozen salmon?",
+        "a": "Yes. Thaw it fully in the fridge overnight, then pat very dry before seasoning. Excess moisture is the enemy of crisp edges."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Is it very spicy?",
+        "a": "It is sweet first, warm second. For mild, use 1 teaspoon hot sauce and skip the flakes; for hotter, add extra flakes or a hotter sauce."
+      },
+      {
+        "q": "Can I cook these in an air fryer?",
+        "a": "Yes. Air-fry at 400°F (200°C) for 7-9 minutes in a single layer, shaking once, then glaze and give them 1 more minute."
       }
     ],
     "relatedSlugs": [
@@ -1050,7 +1554,7 @@
   {
     "slug": "crispy-smashed-potatoes-with-garlic-herb-yogurt",
     "title": "Crispy Smashed Potatoes With Garlic Herb Yogurt",
-    "metaDescription": "Crispy Smashed Potatoes With Garlic Herb Yogurt. Golden oven-crisped baby potatoes served with cool lemon-dill yogurt.",
+    "metaDescription": "Crispy smashed potatoes with garlic herb yogurt: baby potatoes boiled, smashed and roasted until shatter-crisp, served over lemony garlic yogurt. 40 minutes.",
     "category": "Cozy Comfort Food Recipes",
     "categorySlug": "cozy-comfort-food-recipes",
     "readTime": "40 min total",
@@ -1076,100 +1580,158 @@
     "updatedAt": "2026-12-21",
     "image": "/images/crispy-smashed-potatoes-with-garlic-herb-yogurt.webp",
     "imageAlt": "Editorial illustration card for Crispy Smashed Potatoes With Garlic Herb Yogurt",
-    "excerpt": "Golden oven-crisped baby potatoes served with cool lemon-dill yogurt.",
-    "intro": "Crispy Smashed Potatoes With Garlic Herb Yogurt gives you a complete, budget-friendly meal using pantry staples. Golden oven-crisped baby potatoes served with cool lemon-dill yogurt. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Baby potatoes smashed flat and roasted until the edges shatter, served over cool garlic-herb yogurt with lemon — a 40-minute side that steals the plate.",
+    "intro": "Crispy smashed potatoes are a texture dish: fluffy centres, craggy golden edges, and a cool garlic-herb yogurt underneath to catch the heat and richness. The method is simple — boil, smash, roast hot — but the details decide whether they crisp or steam. This research-based version plans about 40 minutes total and treats the yogurt as a sauce, not an afterthought.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "10 min",
-      "cookTime": "30 min",
-      "totalTime": "40 min",
-      "servings": 4,
       "estimatedCostPerServing": "$1.35",
       "estimatedProteinPerServing": "7g",
       "estimatedFibrePerServing": "4g",
       "ingredients": [
         {
           "amount": 2,
-          "unit": "tbsp",
-          "item": "olive oil or butter"
-        },
-        {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
-        },
-        {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "unit": "lb",
+          "item": "baby potatoes (about 1 1/2 inches wide), scrubbed"
         },
         {
           "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "unit": "tbsp",
+          "item": "fine salt for the boiling water, plus 3/4 tsp for seasoning"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "olive oil"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "garlic powder"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "plain Greek yogurt (2% or whole)"
+        },
+        {
+          "amount": 1,
+          "unit": "small clove",
+          "item": "garlic, finely grated"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice, plus zest of 1/2 lemon"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "finely chopped fresh parsley or dill"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "chopped chives, plus more to serve"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "extra-virgin olive oil, for drizzling"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Place the potatoes in a large pot, cover with cold water by 1 inch, add 1 tablespoon salt, and bring to a boil. Simmer 15-18 minutes until a knife slides in easily but the potatoes are not falling apart.",
+        "Meanwhile, stir the Greek yogurt, grated garlic, lemon juice, lemon zest, parsley or dill, chives and a pinch of salt in a bowl. Refrigerate so the flavours meld.",
+        "Heat the oven to 450°F (230°C). Drain the potatoes and let them steam-dry in the colander for 3-5 minutes — surface moisture is the enemy of crispness.",
+        "Tip the potatoes onto a large rimmed sheet pan. Using the flat bottom of a glass or measuring cup, smash each potato to about 1/2 inch thick, keeping it in one piece.",
+        "Drizzle with the 3 tablespoons olive oil and season with 3/4 teaspoon salt, garlic powder, smoked paprika and black pepper. Make sure oil reaches the craggy edges.",
+        "Roast 20-25 minutes without flipping, until the bottoms and edges are deep golden and crisp. For extra colour, broil 1-2 minutes at the end, watching closely.",
+        "Spread the garlic herb yogurt on a serving plate, arrange the hot potatoes on top, drizzle with extra-virgin olive oil and extra chives, and serve immediately."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap baby potatoes for fingerlings or small Yukon Golds cut to a similar size; avoid large russets, which smash unevenly and dry out.",
+        "Use sour cream or a 50/50 mix of yogurt and mayo instead of Greek yogurt for a richer sauce; reduce the lemon slightly.",
+        "Make it dairy-free with a thick coconut or cashew yogurt and an extra squeeze of lemon."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Store potatoes and yogurt separately in the fridge: potatoes up to 4 days, yogurt up to 4 days. Re-crisp potatoes in a 425°F (220°C) oven or air fryer for 8-10 minutes until hot and crisp again — the microwave makes them limp. Do not freeze the yogurt sauce; roasted potatoes freeze acceptably for up to 1 month and re-crisp from frozen at 425°F for 12-15 minutes.",
+      "prepTime": "10 min",
+      "cookTime": "30 min",
+      "totalTime": "40 min",
+      "servings": 4,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why Smashed Potatoes Crisp Better Than Roast Potatoes",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this crispy smashed potatoes with garlic herb yogurt plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Smashing creates thin, ragged edges with huge surface area, and those edges are where crispness lives. The centres stay fluffy because the potato was boiled tender first, so you get both textures in one bite.",
+          "The cool yogurt underneath is not decoration. Its acidity and garlic cut the roasted richness, and the temperature contrast makes the potatoes taste hotter and crisper by comparison."
+        ]
+      },
+      {
+        "heading": "Technique Tips That Decide Crisp vs Soggy",
+        "paragraphs": [
+          "Three details matter most: salt the boiling water so the potatoes are seasoned inside, steam-dry after draining, and roast hot without crowding."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Start potatoes in cold water so they cook evenly to the centre.",
+          "Smash to 1/2 inch — thinner shatters into chips, thicker stays soft in the middle.",
+          "Use a large pan or two pans. Overlapping potatoes steam each other and never crisp.",
+          "Do not flip. The bottom crust forms against the hot pan; flipping tears it."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "These work beside roast chicken, salmon, steak or grilled sausages, and they hold their own as a vegetarian main with a fried egg and salad. For a party, serve them on the yogurt platter with extra herbs and let people grab with their hands.",
+          "Topping variations turn them into loaded potatoes: crumbled feta and olives, chili crisp and spring onions, or grated Parmesan added in the last 5 minutes of roasting."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "One of the cheapest impressive sides there is — potatoes, yogurt and herbs do all the work."
+        ],
+        "bullets": [
+          "Produce: 2 lb baby potatoes, garlic, lemon, fresh parsley or dill, chives.",
+          "Dairy: plain Greek yogurt.",
+          "Pantry: olive oil, extra-virgin olive oil, salt, garlic powder, smoked paprika, black pepper."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "Boil and smash the potatoes up to a day ahead, refrigerate them on the pan uncovered (the dry fridge air helps crispness), then oil, season and roast when needed, adding 3-5 minutes. The yogurt sauce also improves after a few hours in the fridge.",
+          "Variations: toss the hot potatoes with grated Parmesan and lemon zest, swap smoked paprika for za'atar or Cajun seasoning, or stir harissa into the yogurt for a spicy version."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Why didn't my potatoes get crispy?",
+        "a": "Usually moisture or crowding: the potatoes were not steam-dried, the pan was overloaded, or the oven was not fully at 450°F (230°C). Dry surfaces, space and high heat fix it."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Can I use regular large potatoes?",
+        "a": "Small potatoes work best because they smash into even rounds. If using larger Yukon Golds, cut them into 1 1/2-inch chunks before boiling so they smash evenly."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Can I make them in an air fryer?",
+        "a": "Yes. Air-fry smashed, oiled potatoes at 400°F (200°C) for 12-15 minutes in a single layer, working in batches if needed."
+      },
+      {
+        "q": "How do I keep the yogurt from tasting too garlicky?",
+        "a": "Use one small clove, grated finely, and let the sauce sit at least 15 minutes — raw garlic mellows in yogurt. Add more lemon if it still bites."
       }
     ],
     "relatedSlugs": [
@@ -1181,7 +1743,7 @@
   {
     "slug": "sparkling-rosemary-grapefruit-mocktail",
     "title": "Sparkling Rosemary Grapefruit Mocktail",
-    "metaDescription": "Sparkling Rosemary Grapefruit Mocktail. Fresh ruby grapefruit juice shaken with rosemary syrup and topped with sparkling water.",
+    "metaDescription": "Sparkling rosemary grapefruit mocktail: fresh grapefruit, rosemary simple syrup and sparkling water over ice. Bright, bitter-sweet, alcohol-free, 10 minutes.",
     "category": "Easy Drinks and Mocktails",
     "categorySlug": "easy-drinks-and-mocktails",
     "readTime": "10 min total",
@@ -1207,100 +1769,143 @@
     "updatedAt": "2026-12-21",
     "image": "/images/sparkling-rosemary-grapefruit-mocktail.webp",
     "imageAlt": "Editorial illustration card for Sparkling Rosemary Grapefruit Mocktail",
-    "excerpt": "Fresh ruby grapefruit juice shaken with rosemary syrup and topped with sparkling water.",
-    "intro": "Sparkling Rosemary Grapefruit Mocktail gives you a complete, budget-friendly meal using pantry staples. Fresh ruby grapefruit juice shaken with rosemary syrup and topped with sparkling water. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Fresh grapefruit and rosemary syrup topped with sparkling water over ice — a bright, bitter-sweet alcohol-free drink that takes 10 minutes.",
+    "intro": "This sparkling rosemary grapefruit mocktail is built like a proper cocktail, not juice with bubbles: a quick rosemary simple syrup for herbal depth, fresh grapefruit for bitter-sweet citrus, lime for acidity, and sparkling water added last so it stays lively. It takes about 10 minutes for two glasses and suits brunch, holidays or any evening where a grown-up alcohol-free option matters. This research-based version keeps the sweetness adjustable.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "5 min",
-      "cookTime": "5 min",
-      "totalTime": "10 min",
-      "servings": 2,
       "estimatedCostPerServing": "$1.10",
       "estimatedProteinPerServing": "0g",
-      "estimatedFibrePerServing": "0g",
+      "estimatedFibrePerServing": "1g",
       "ingredients": [
         {
-          "amount": 2,
-          "unit": "tbsp",
-          "item": "olive oil or butter"
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "granulated sugar"
         },
         {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "water"
         },
         {
           "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "unit": "sprigs",
+          "item": "fresh rosemary, plus 2 small sprigs for garnish"
         },
         {
           "amount": 1,
           "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "item": "fresh grapefruit juice (from about 2 grapefruits), strained"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh lime juice (about 1 lime)"
         },
         {
           "amount": 1,
-          "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "unit": "pinch",
+          "item": "fine salt"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "chilled sparkling water or club soda"
+        },
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "ice cubes"
+        },
+        {
+          "amount": 2,
+          "unit": "thin slices",
+          "item": "grapefruit, for garnish"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Make the rosemary syrup: combine the sugar, water and 2 rosemary sprigs in a small saucepan. Heat over medium heat, stirring, until the sugar dissolves, about 2-3 minutes. Remove from the heat and steep 5 minutes, then remove the rosemary. (This makes about 1/3 cup syrup; you will use most of it.)",
+        "Juice the grapefruits and lime, and strain out seeds and excess pulp if you prefer a cleaner drink.",
+        "Fill two tall glasses with ice. Divide the grapefruit juice, lime juice and a pinch of salt between the glasses.",
+        "Add 2 tablespoons rosemary syrup to each glass and stir briefly to combine.",
+        "Top each glass slowly with about 3/4 cup chilled sparkling water, pouring down the side to keep the bubbles.",
+        "Stir once gently, taste, and adjust: more syrup for sweetness, more lime for sharpness.",
+        "Garnish each glass with a grapefruit slice and a small rosemary sprig (slap the sprig between your palms first to release its aroma) and serve immediately."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap grapefruit for blood orange or regular orange juice for a sweeter, less bitter drink; reduce the syrup to 1 tablespoon per glass.",
+        "Use thyme or basil instead of rosemary in the syrup for a softer herbal note.",
+        "Replace sparkling water with ginger beer for a spicier, sweeter mocktail — reduce the syrup accordingly."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Serve immediately once the sparkling water goes in — the bubbles fade within minutes. The rosemary syrup keeps refrigerated in a sealed jar for up to 2 weeks, and the grapefruit-lime juice base keeps up to 2 days refrigerated; combine with ice and sparkling water only when serving. Do not freeze the finished drink.",
+      "prepTime": "5 min",
+      "cookTime": "5 min",
+      "totalTime": "10 min",
+      "servings": 2,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why This Tastes Like a Cocktail, Not Juice",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this sparkling rosemary grapefruit mocktail plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Three elements create the grown-up profile: bitterness from grapefruit, herbal depth from rosemary syrup, and acidity from lime, with a pinch of salt that makes citrus taste more vivid. Sparkling water adds the bite that alcohol usually provides.",
+          "Sweetness is deliberately adjustable. Grapefruits vary, so the syrup is added per glass and tasted, rather than locking the whole batch into one level."
+        ]
+      },
+      {
+        "heading": "Technique Tips for a Lively, Balanced Glass",
+        "paragraphs": [
+          "Cold ingredients and gentle handling protect the carbonation, which is half the drink's texture."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Chill the sparkling water and juice before mixing; warm soda goes flat fast.",
+          "Add sparkling water last and stir once — vigorous stirring knocks out bubbles.",
+          "Steep rosemary off the heat; boiling it hard makes the syrup taste medicinal.",
+          "Fresh juice matters here. Bottled grapefruit juice is flatter and sweeter; if using it, add extra lime."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Serve in tall glasses over plenty of ice for brunch, or in stemmed glasses with a sugared rim for a holiday table. A rosemary sprig and grapefruit slice make it look deliberate with almost no effort.",
+          "It pairs well with salty, rich food — brunch spreads, cheese boards, roast chicken — because the bitterness and bubbles reset the palate between bites."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "A short fresh list; the syrup ingredients are pantry basics."
+        ],
+        "bullets": [
+          "Produce: 2 grapefruits, 1 lime, fresh rosemary.",
+          "Pantry: granulated sugar, fine salt.",
+          "Drinks: chilled sparkling water or club soda."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Batching",
+        "paragraphs": [
+          "For a party, multiply the syrup and juice base and refrigerate them separately. Set out glasses, ice and sparkling water so each drink is assembled fresh — batching the finished mocktail in a pitcher loses the fizz within about 20 minutes.",
+          "Variations: muddle a few raspberries in each glass for colour, add a splash of cranberry juice for a holiday version, or rim glasses with flaky salt and grapefruit zest."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Can I use bottled grapefruit juice?",
+        "a": "Yes, though fresh tastes brighter. Use 1 cup bottled juice, keep the lime, and start with less syrup since bottled juice is often sweeter."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "How do I make it less bitter?",
+        "a": "Add more rosemary syrup a teaspoon at a time, or swap half the grapefruit juice for orange juice. A bigger pinch of salt also softens bitterness."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Can I make the syrup ahead?",
+        "a": "Yes — it keeps up to 2 weeks refrigerated in a sealed jar. It is also good in lemonade, iced tea or over grapefruit segments."
+      },
+      {
+        "q": "How do I scale it for a party?",
+        "a": "Multiply the syrup and juice base by the number of guests, keep everything cold, and top each glass with sparkling water to order so it stays fizzy."
       }
     ],
     "relatedSlugs": [
@@ -1312,7 +1917,7 @@
   {
     "slug": "iced-strawberry-matcha-latte-at-home",
     "title": "Iced Strawberry Matcha Latte at Home",
-    "metaDescription": "Iced Strawberry Matcha Latte at Home. Muddled fresh strawberries layered with cold milk and whisked ceremonial matcha.",
+    "metaDescription": "Iced strawberry matcha latte at home: macerated strawberries, cold milk and whisked ceremonial-style matcha layered over ice. Cafe-style, ready in 5 minutes.",
     "category": "Easy Drinks and Mocktails",
     "categorySlug": "easy-drinks-and-mocktails",
     "readTime": "5 min total",
@@ -1331,107 +1936,144 @@
       },
       {
         "label": "Est. Protein",
-        "value": "4g"
+        "value": "6g"
       }
     ],
     "publishedAt": "2026-12-21",
     "updatedAt": "2026-12-21",
     "image": "/images/iced-strawberry-matcha-latte-at-home.webp",
     "imageAlt": "Editorial illustration card for Iced Strawberry Matcha Latte at Home",
-    "excerpt": "Muddled fresh strawberries layered with cold milk and whisked ceremonial matcha.",
-    "intro": "Iced Strawberry Matcha Latte at Home gives you a complete, budget-friendly meal using pantry staples. Muddled fresh strawberries layered with cold milk and whisked ceremonial matcha. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Sweet macerated strawberries under cold milk and bright green whisked matcha — the cafe layered latte, made at home in 5 minutes.",
+    "intro": "An iced strawberry matcha latte at home is mostly about layers: jammy sweetened strawberries at the bottom, cold milk in the middle, and vivid green matcha poured slowly over ice so it floats before swirling in. The whole drink takes about 5 minutes once the matcha is whisked properly. This research-based version uses fresh strawberries and a small amount of sugar so the fruit tastes like fruit, not syrup.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "5 min",
-      "cookTime": "0 min",
-      "totalTime": "5 min",
-      "servings": 1,
       "estimatedCostPerServing": "$1.75",
-      "estimatedProteinPerServing": "4g",
-      "estimatedFibrePerServing": "1g",
+      "estimatedProteinPerServing": "6g",
+      "estimatedFibrePerServing": "2g",
       "ingredients": [
         {
-          "amount": 2,
-          "unit": "tbsp",
-          "item": "olive oil or butter"
-        },
-        {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "fresh strawberries, hulled and chopped (about 5 berries)"
         },
         {
           "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "unit": "tsp",
+          "item": "granulated sugar or honey, divided"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "matcha powder (ceremonial or high-quality culinary grade)"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "hot water, about 175°F (80°C), not boiling"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "cold whole milk or oat milk"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "vanilla extract (optional, stirred into the milk)"
         },
         {
           "amount": 1,
           "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "item": "ice cubes"
         },
         {
           "amount": 1,
-          "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
-        },
-        {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "unit": "whole",
+          "item": "strawberry, sliced, for garnish (optional)"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Put the chopped strawberries and 1 teaspoon sugar in the serving glass. Muddle with a spoon or muddler for 30 seconds until juicy and jammy, with some small pieces remaining.",
+        "Sift the matcha into a small bowl to remove clumps. Add the remaining 1 teaspoon sugar if you like your matcha lightly sweetened.",
+        "Pour in the hot water (about 175°F / 80°C — steaming, not boiling) and whisk briskly in a W or M motion for 20-30 seconds until frothy with no dry pockets. A bamboo whisk works best; a small milk frother also works.",
+        "Fill the glass with ice over the strawberries, then pour in the cold milk slowly.",
+        "Fill the glass with ice over the strawberries, stir the vanilla into the cold milk if using, then pour the milk in slowly.",
+        "Garnish with a strawberry slice if you like, then stir before drinking so the strawberry, milk and matcha combine."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Use frozen strawberries, thawed with their juices, when fresh berries are out of season; reduce the sugar if they are sweetened.",
+        "Oat milk gives the creamiest dairy-free version and pairs naturally with matcha; almond milk is thinner and lets the matcha taste stronger.",
+        "Swap strawberries for raspberries or mango for a different fruit layer with the same method."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Serve immediately — the layers merge and the ice dilutes the drink within about 15 minutes. The macerated strawberries keep refrigerated up to 2 days, and whisked matcha is best made fresh each time. Do not store the assembled latte; make the components ahead instead.",
+      "prepTime": "5 min",
+      "cookTime": "0 min",
+      "totalTime": "5 min",
+      "servings": 1,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why the Layers Work (and Taste Better Stirred)",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this iced strawberry matcha latte at home plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "The layered look is not just for photos. Keeping the sweet strawberries at the bottom and the matcha on top means the first sips are milky and green, and stirring gradually brings the fruit up, so the drink changes as you drink it.",
+          "Matcha's grassy, slightly bitter edge is exactly what sweet strawberries need. Without the fruit the latte is earthy; without the matcha it is strawberry milk. Together they balance."
+        ]
+      },
+      {
+        "heading": "Technique Tips for Smooth, Bright Matcha",
+        "paragraphs": [
+          "Matcha quality and water temperature decide whether the drink tastes sweet and vivid or dull and bitter."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Sift the matcha — it clumps easily and unsifted lumps never fully dissolve in cold drinks.",
+          "Use water around 175°F (80°C). Boiling water scorches matcha and makes it bitter.",
+          "Whisk until frothy; the foam helps the matcha float in a layer over the milk.",
+          "Pour matcha over a spoon and plenty of ice to keep the layers distinct."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Serve in a clear tall glass so the pink, white and green layers show — that visual is half the appeal. It suits a slow morning, an afternoon pick-me-up, or a brunch spread with pastries.",
+          "For a dessert-leaning version, add a spoonful of strawberry jam under the fresh berries or top with lightly whipped cream. For a lighter daily version, halve the sugar and use low-fat milk."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "Five ingredients, and the matcha is the one worth buying well — a small tin makes many lattes."
+        ],
+        "bullets": [
+          "Produce: fresh strawberries.",
+          "Pantry: matcha powder, granulated sugar or honey.",
+          "Dairy: whole milk or oat milk."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "Macerate a larger batch of strawberries and refrigerate up to 2 days; each latte then takes about 3 minutes. You can also whisk matcha with cold water in a jar for a quicker, slightly less frothy version.",
+          "Variations: blend the strawberries into a smooth puree for a cleaner layer, add 1/4 teaspoon vanilla to the milk, or use coconut milk for a tropical-leaning version."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Why is my matcha bitter or clumpy?",
+        "a": "Boiling water and unsifted powder are the usual causes. Sift the matcha, use water around 175°F (80°C), and whisk until frothy before pouring."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Can I use culinary-grade matcha?",
+        "a": "Yes, if it is fresh and bright green. Dull, yellowish matcha tastes flat in a latte. Ceremonial grade is smoother but not required."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "How do I make it less sweet?",
+        "a": "Skip the sugar in the matcha and use only 1 teaspoon with the strawberries, or rely on ripe berries alone. Taste the muddled fruit first."
+      },
+      {
+        "q": "Can I make it hot instead of iced?",
+        "a": "Yes. Warm the milk, skip the ice, and layer strawberries, warm milk and matcha in a mug. The fruit softens more in the heat, which some people prefer."
       }
     ],
     "relatedSlugs": [
@@ -1443,7 +2085,7 @@
   {
     "slug": "creamy-tuscan-white-bean-kale-soup",
     "title": "Creamy Tuscan White Bean & Kale Soup",
-    "metaDescription": "Creamy Tuscan White Bean & Kale Soup. Hearty cannellini beans, Tuscan kale, garlic, and rosemary in one pot.",
+    "metaDescription": "Creamy Tuscan white bean and kale soup: cannellini beans, kale and Italian herbs in a garlicky broth finished with cream and Parmesan. One pot, 30 minutes.",
     "category": "Healthy Bean Recipes",
     "categorySlug": "healthy-bean-recipes",
     "readTime": "30 min total",
@@ -1469,14 +2111,10 @@
     "updatedAt": "2026-12-21",
     "image": "/images/creamy-tuscan-white-bean-kale-soup.webp",
     "imageAlt": "Editorial illustration card for Creamy Tuscan White Bean & Kale Soup",
-    "excerpt": "Hearty cannellini beans, Tuscan kale, garlic, and rosemary in one pot.",
-    "intro": "Creamy Tuscan White Bean & Kale Soup gives you a complete, budget-friendly meal using pantry staples. Hearty cannellini beans, Tuscan kale, garlic, and rosemary in one pot. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Cannellini beans and kale in a garlicky, herbed broth finished with cream and Parmesan — a cozy Tuscan-style soup in one pot in 30 minutes.",
+    "intro": "Creamy Tuscan white bean and kale soup takes the ribollita idea — beans, greens, garlic, good olive oil — and makes it weeknight-fast with canned beans and a splash of cream instead of a long simmer. Some beans are mashed into the broth so the soup turns creamy from within, not just from dairy. This research-based one-pot version is ready in about 30 minutes and reheats beautifully.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "10 min",
-      "cookTime": "20 min",
-      "totalTime": "30 min",
-      "servings": 4,
       "estimatedCostPerServing": "$1.65",
       "estimatedProteinPerServing": "16g",
       "estimatedFibrePerServing": "11g",
@@ -1484,85 +2122,158 @@
         {
           "amount": 2,
           "unit": "tbsp",
-          "item": "olive oil or butter"
-        },
-        {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
-        },
-        {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "item": "olive oil, plus more for serving"
         },
         {
           "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "unit": "medium",
+          "item": "yellow onion, diced"
+        },
+        {
+          "amount": 2,
+          "unit": "medium + 2 stalks",
+          "item": "carrots, diced, and celery, diced"
+        },
+        {
+          "amount": 4,
+          "unit": "cloves",
+          "item": "garlic, minced"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "Italian seasoning"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "smoked paprika, plus 1/4 tsp crushed red pepper flakes"
+        },
+        {
+          "amount": 2,
+          "unit": "cans (15 oz each)",
+          "item": "cannellini beans, drained and rinsed"
+        },
+        {
+          "amount": 1,
+          "unit": "can (14.5 oz)",
+          "item": "diced tomatoes with their juices"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "low-sodium vegetable or chicken broth"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "chopped kale leaves, stems removed (about 1 bunch)"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "finely grated Parmesan, plus more to serve"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "fine salt, plus black pepper to taste"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Heat the olive oil in a large pot or Dutch oven over medium heat. Add the onion, carrots and celery and cook 6-7 minutes until softened and the onion is translucent.",
+        "Add the garlic, Italian seasoning, smoked paprika and red pepper flakes. Cook 1 minute until fragrant.",
+        "Add the cannellini beans, diced tomatoes with juices, and broth. Bring to a boil, then reduce to a simmer for 12-15 minutes so the flavours meld.",
+        "Using a potato masher or the back of a spoon, mash about one-third of the beans against the side of the pot. Stir — the broth will turn visibly creamier.",
+        "Add the chopped kale and simmer 3-4 minutes until tender but still green.",
+        "Reduce the heat to low and stir in the heavy cream and Parmesan until melted. Do not boil hard. Season with salt and black pepper.",
+        "Remove from the heat, stir in the lemon juice, and serve with extra Parmesan, a drizzle of olive oil and crusty bread."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap kale for Swiss chard (simmer 2-3 minutes) or baby spinach (stir in off the heat for 1 minute).",
+        "Make it dairy-free by skipping the cream and Parmesan, mashing more beans for body, and finishing with extra olive oil and lemon.",
+        "Add 8 oz crumbled Italian sausage, browned with the onion, for a meaty version; reduce the salt."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Refrigerate in an airtight container for up to 5 days — the flavours deepen overnight. Reheat gently on the stove until steaming, loosening with a splash of broth if it has thickened. Freeze for up to 3 months (ideally before adding cream; stir cream in after thawing and reheating). Add fresh lemon and Parmesan when serving leftovers.",
+      "prepTime": "10 min",
+      "cookTime": "20 min",
+      "totalTime": "30 min",
+      "servings": 4,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Where the Creaminess Actually Comes From",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this creamy tuscan white bean & kale soup plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Mashing a third of the beans releases their starch into the broth, which is the traditional Tuscan trick for body without much dairy. The small amount of cream and Parmesan then reads as richness rather than heaviness.",
+          "Kale is added late and cooked briefly so it stays green and slightly chewy against the soft beans. Lemon at the end lifts the whole pot — without it, bean soups can taste muddy."
+        ]
+      },
+      {
+        "heading": "Technique Tips for a Soup That Tastes Simmered All Day",
+        "paragraphs": [
+          "Building the base properly matters more than simmer time: softened vegetables, bloomed spices, then beans and tomatoes."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Dice the onion, carrots and celery small and even so they soften at the same rate.",
+          "Remove kale stems — they stay tough long after the leaves are tender.",
+          "Mash beans in the pot rather than blending; you want a rustic mix of whole beans and creamy broth.",
+          "Season after the Parmesan goes in, since cheese and broth both add salt."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Crusty bread or garlic toast is essential for the broth. A spoonful of pesto, a drizzle of chili oil or extra Parmesan on each bowl lets people finish it their way.",
+          "With a simple salad it is a complete vegetarian dinner. For a heartier bowl, ladle it over toasted bread rubbed with garlic, ribollita-style, or stir in small pasta for the last 8 minutes of simmering."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "Mostly pantry staples plus one bunch of kale — a reliable end-of-week soup."
+        ],
+        "bullets": [
+          "Pantry: olive oil, Italian seasoning, smoked paprika, red pepper flakes, 2 cans (15 oz) cannellini beans, 1 can (14.5 oz) diced tomatoes, low-sodium broth.",
+          "Produce: onion, carrots, celery, garlic, kale, lemon.",
+          "Dairy: heavy cream, Parmesan.",
+          "To serve: crusty bread."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "This is an ideal make-ahead soup: it keeps 5 days refrigerated, freezes for 3 months, and tastes better on day two. Freeze it before adding cream for the best texture, then finish with cream and lemon after reheating.",
+          "Variations: add a Parmesan rind to the simmer for depth (remove before serving), stir in sun-dried tomatoes with the garlic, or swap smoked paprika for fennel seeds for a sausage-like warmth without meat."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Can I use dried beans?",
+        "a": "Yes. Cook 1 cup dried cannellini beans until tender (about 3 cups cooked) and use their cooking liquid as part of the broth for extra body."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Why does my soup taste bland?",
+        "a": "Bean soups need enough salt, acid and fat. Taste at the end and adjust: more salt, the full tablespoon of lemon, and a drizzle of good olive oil usually fix it."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Can I make it in a slow cooker?",
+        "a": "Yes. Add everything except kale, cream, Parmesan and lemon; cook on low 4-5 hours. Mash some beans, then stir in kale for the last 20 minutes and finish as written."
+      },
+      {
+        "q": "How do I thicken or thin it?",
+        "a": "Mash more beans to thicken; add broth a 1/2 cup at a time to thin. It also thickens naturally as it sits in the fridge."
       }
     ],
     "relatedSlugs": [
@@ -1574,7 +2285,7 @@
   {
     "slug": "15-minute-garlic-butter-shrimp-zucchini",
     "title": "15-Minute Garlic Butter Shrimp & Zucchini",
-    "metaDescription": "15-Minute Garlic Butter Shrimp & Zucchini. Quick-seared shrimp with zucchini ribbons, lemon juice, and parsley.",
+    "metaDescription": "15-minute garlic butter shrimp and zucchini: plump shrimp seared in garlic butter with zucchini, lemon and chili flakes. One skillet, low-carb, weeknight-fast.",
     "category": "Quick 30 Minute Dinner Recipes",
     "categorySlug": "quick-30-minute-dinner-recipes",
     "readTime": "15 min total",
@@ -1600,100 +2311,153 @@
     "updatedAt": "2026-12-21",
     "image": "/images/15-minute-garlic-butter-shrimp-zucchini.webp",
     "imageAlt": "Editorial illustration card for 15-Minute Garlic Butter Shrimp & Zucchini",
-    "excerpt": "Quick-seared shrimp with zucchini ribbons, lemon juice, and parsley.",
-    "intro": "15-Minute Garlic Butter Shrimp & Zucchini gives you a complete, budget-friendly meal using pantry staples. Quick-seared shrimp with zucchini ribbons, lemon juice, and parsley. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Plump shrimp seared in garlic butter with tender zucchini, lemon and a pinch of chili — one skillet and 15 minutes, start to finish.",
+    "intro": "Garlic butter shrimp and zucchini is a 15-minute skillet dinner built on timing: zucchini first so it browns instead of steaming, shrimp last so it stays plump, and garlic butter tying it together with lemon at the end. It is naturally low-carb and light, but the butter and chili flakes keep it from tasting like a compromise. This research-based version is scaled for three servings and one pan.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "5 min",
-      "cookTime": "10 min",
-      "totalTime": "15 min",
-      "servings": 3,
       "estimatedCostPerServing": "$3.40",
       "estimatedProteinPerServing": "26g",
       "estimatedFibrePerServing": "2g",
       "ingredients": [
         {
+          "amount": 1,
+          "unit": "lb",
+          "item": "large shrimp (31/40 count), peeled and deveined, tails on or off"
+        },
+        {
           "amount": 2,
-          "unit": "tbsp",
-          "item": "olive oil or butter"
+          "unit": "medium",
+          "item": "zucchini, halved lengthwise and sliced 1/2 inch thick"
         },
         {
           "amount": 3,
+          "unit": "tbsp",
+          "item": "unsalted butter, divided"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 4,
           "unit": "cloves",
-          "item": "garlic, finely minced"
+          "item": "garlic, minced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "crushed red pepper flakes, plus more to serve"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "fine salt, divided"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice, plus lemon wedges to serve"
         },
         {
           "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
-        },
-        {
-          "amount": 1,
-          "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
-        },
-        {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "unit": "tbsp",
+          "item": "chopped fresh parsley"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Pat the shrimp very dry with paper towels and season with 1/2 teaspoon salt, black pepper and smoked paprika. Dry shrimp sear; wet shrimp steam.",
+        "Heat the olive oil and 1 tablespoon butter in a large skillet over medium-high heat. Add the zucchini in a single layer, season with the remaining 1/4 teaspoon salt, and cook undisturbed 2-3 minutes until golden on one side. Flip and cook 1-2 more minutes until just tender. Transfer to a plate.",
+        "In the same skillet over medium heat, melt the remaining 2 tablespoons butter. Add the garlic and red pepper flakes and cook 30 seconds until fragrant — do not brown the garlic.",
+        "Add the shrimp in a single layer and cook 1-2 minutes per side, until pink, opaque and curled into a loose C shape. The thickest shrimp should reach 145°F (63°C).",
+        "Return the zucchini to the pan and toss everything in the garlic butter for 30 seconds to rewarm.",
+        "Remove from the heat, add the lemon juice and parsley, toss once more, and serve immediately with lemon wedges and extra chili flakes."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap zucchini for yellow squash, asparagus pieces or green beans; keep the sear-first, remove, then return method.",
+        "Use ghee or olive oil instead of butter for a dairy-free version; add an extra squeeze of lemon to replace the richness.",
+        "Frozen shrimp works: thaw fully, drain and pat very dry, or it will release water and prevent searing."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Best eaten immediately. Leftovers keep refrigerated in an airtight container for up to 2 days; reheat gently in a skillet over low heat just until warmed through (1-2 minutes) so the shrimp do not turn rubbery, and avoid the microwave if possible. Do not freeze the cooked dish — zucchini turns watery and shrimp toughen.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalTime": "15 min",
+      "servings": 3,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why the Order of Cooking Matters",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this 15-minute garlic butter shrimp & zucchini plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Zucchini releases water as it cooks. Searing it first, alone, lets that moisture evaporate and the edges brown. Shrimp cooked in a wet pan would steam, turn rubbery and never pick up the garlic butter properly.",
+          "Garlic goes in after the zucchini and just before the shrimp, so it perfumes the butter without burning. Lemon off the heat keeps the finish bright instead of cooked and dull."
+        ]
+      },
+      {
+        "heading": "Technique Tips for Plump, Not Rubbery, Shrimp",
+        "paragraphs": [
+          "Shrimp cook in minutes and signal doneness clearly: pink, opaque, and curled into a loose C. A tight O shape means they have gone too far."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Pat shrimp dry and do not crowd the pan; work in two batches if your skillet is small.",
+          "Keep the heat at medium once the butter and garlic go in — browned garlic turns bitter fast.",
+          "Pull the pan off the heat as soon as the shrimp are opaque; carryover heat finishes them in the sauce.",
+          "Season in layers: shrimp and zucchini each get their own salt."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Serve over cauliflower rice, buttered orzo, jasmine rice or crusty bread to catch the garlic butter. A simple tomato-cucumber salad or steamed green beans round out the plate without adding cooking time.",
+          "For a pasta night, toss the whole skillet with 8 oz cooked linguine and a splash of pasta water — the garlic butter becomes the sauce."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "A short fresh list; shrimp is the main purchase and everything else is a staple."
+        ],
+        "bullets": [
+          "Seafood: 1 lb large shrimp, peeled and deveined.",
+          "Produce: 2 zucchini, garlic, lemon, fresh parsley.",
+          "Dairy: unsalted butter.",
+          "Pantry: olive oil, smoked paprika, red pepper flakes, salt, black pepper."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "You can slice the zucchini, mince the garlic and peel the shrimp a few hours ahead and refrigerate them separately; the cooking itself is 10 minutes and best done fresh. The garlic butter base also works over scallops or chicken strips.",
+          "Variations: add halved cherry tomatoes with the zucchini, stir in a splash of white wine after the garlic, or finish with grated Parmesan and basil for an Italian-leaning plate."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "How do I know the shrimp are done?",
+        "a": "They turn pink and opaque and curl into a loose C shape; the thickest should reach 145°F (63°C). Remove them promptly — overcooked shrimp turn rubbery."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Why did my zucchini get soggy?",
+        "a": "Crowding or low heat traps steam. Use a large skillet over medium-high heat, a single layer, and let the first side brown undisturbed for 2-3 minutes."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Can I use frozen shrimp?",
+        "a": "Yes. Thaw completely, drain well and pat very dry before seasoning. Any surface water will prevent searing and thin the butter sauce."
+      },
+      {
+        "q": "How do I scale it for a crowd?",
+        "a": "Double the ingredients but sear the zucchini and shrimp in batches so nothing crowds. Combine everything at the end with the garlic butter."
       }
     ],
     "relatedSlugs": [
@@ -1705,7 +2469,7 @@
   {
     "slug": "valentine-s-raspberry-chocolate-chia-pudding",
     "title": "Valentine's Raspberry Chocolate Chia Pudding",
-    "metaDescription": "Valentine's Raspberry Chocolate Chia Pudding. Creamy cocoa chia pudding topped with warm mashed raspberries.",
+    "metaDescription": "Valentine's raspberry chocolate chia pudding: rich chocolate chia pudding layered with raspberry sauce and fresh berries. Make-ahead, 10 minutes hands-on plus chilling.",
     "category": "Easy Drinks and Mocktails",
     "categorySlug": "easy-drinks-and-mocktails",
     "readTime": "10 min total",
@@ -1731,100 +2495,148 @@
     "updatedAt": "2026-12-21",
     "image": "/images/valentine-s-raspberry-chocolate-chia-pudding.webp",
     "imageAlt": "Editorial illustration card for Valentine's Raspberry Chocolate Chia Pudding",
-    "excerpt": "Creamy cocoa chia pudding topped with warm mashed raspberries.",
-    "intro": "Valentine's Raspberry Chocolate Chia Pudding gives you a complete, budget-friendly meal using pantry staples. Creamy cocoa chia pudding topped with warm mashed raspberries. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Rich chocolate chia pudding layered with bright raspberry sauce and fresh berries — 10 minutes hands-on, then the fridge does the work.",
+    "intro": "Valentine's raspberry chocolate chia pudding pairs two flavours that need each other: deep, slightly bitter chocolate and bright, tart raspberry. The pudding itself is 10 minutes of hands-on work, then chilling sets it into a spoonable, mousse-like dessert for two. This research-based version layers a quick raspberry sauce through the pudding so every spoonful gets both, and it can be made a day ahead — useful on a busy Valentine's evening.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "10 min",
-      "cookTime": "0 min",
-      "totalTime": "10 min",
-      "servings": 2,
       "estimatedCostPerServing": "$1.50",
       "estimatedProteinPerServing": "8g",
-      "estimatedFibrePerServing": "10g",
+      "estimatedFibrePerServing": "12g",
       "ingredients": [
         {
-          "amount": 2,
-          "unit": "tbsp",
-          "item": "olive oil or butter"
-        },
-        {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
-        },
-        {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "chia seeds"
         },
         {
           "amount": 1,
           "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "item": "milk of choice (dairy, oat or coconut)"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "unsweetened cocoa powder"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "maple syrup or honey, divided"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "fine salt"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "fresh or frozen raspberries, plus extra for topping"
         },
         {
           "amount": 1,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "fresh lemon juice"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "dark chocolate shavings or mini chocolate chips, for topping"
+        },
+        {
+          "amount": 2,
+          "unit": "sprigs",
+          "item": "fresh mint, for garnish (optional)"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "In a medium bowl, whisk the milk, cocoa powder, 1 1/2 tablespoons maple syrup, vanilla and salt until the cocoa is fully dissolved with no dry pockets.",
+        "Whisk in the chia seeds. Let the mixture sit 5 minutes, then whisk again thoroughly — this second whisk breaks up clumps and is the key to an even set.",
+        "Cover and refrigerate at least 2 hours, or overnight, until thick and pudding-like. (Hands-on time is about 10 minutes; the chilling is passive.)",
+        "Make the raspberry sauce: mash 3/4 cup raspberries with the remaining 1/2 tablespoon maple syrup and the lemon juice with a fork until juicy with some berry pieces. If using frozen raspberries, thaw first and include their juices.",
+        "Stir the set pudding; if it is thicker than you like, loosen with 1-2 tablespoons milk.",
+        "Layer into two glasses: half the chocolate pudding, half the raspberry sauce, then repeat. Top with the remaining fresh raspberries, chocolate shavings and mint.",
+        "Serve chilled, straight from the fridge."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap raspberries for strawberries or cherries; keep the lemon juice, which keeps the fruit sauce bright against the chocolate.",
+        "Use coconut milk for a richer, almost ganache-like pudding, or Greek yogurt thinned with milk for extra protein and tang.",
+        "Replace maple syrup with honey or a sugar-free sweetener to taste; start with less and adjust after chilling, since cold dulls sweetness."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Refrigerate the assembled puddings, covered, for up to 4 days; add fresh berries and chocolate shavings just before serving. The plain chocolate chia base keeps up to 5 days and the raspberry sauce up to 3 days separately. Chia pudding can be frozen for up to 1 month, but the texture softens on thawing — stir well and serve very cold.",
+      "prepTime": "10 min",
+      "cookTime": "0 min",
+      "totalTime": "10 min",
+      "servings": 2,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why Chocolate and Raspberry Belong Together",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this valentine's raspberry chocolate chia pudding plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Cocoa is bitter and rich; raspberry is tart and fragrant. Each makes the other taste more like itself, which is why the pairing shows up in patisserie so often. Layering instead of mixing keeps both flavours distinct in every spoonful.",
+          "Chia seeds set the pudding without cooking or gelatin, and their mild flavour disappears under cocoa. The result eats like a light chocolate mousse with real fibre and staying power."
+        ]
+      },
+      {
+        "heading": "Technique Tips for a Smooth, Even Set",
+        "paragraphs": [
+          "Chia pudding fails in two ways: clumps and a soupy set. Both are preventable with ratio and whisking."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Whisk twice — once at mixing, once after 5 minutes — to stop seeds clumping as they gel.",
+          "Dissolve cocoa in the milk before adding seeds; dry cocoa pockets never hydrate properly.",
+          "The ratio here (1/4 cup seeds to 1 cup milk) sets spoonable; add 1 tablespoon more seeds for a firmer, sliceable set.",
+          "Taste after chilling and adjust sweetness then; cold food tastes less sweet than room-temperature food."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "Layered in small glasses or jars, this is portioned for two and looks deliberate with almost no effort. A dollop of whipped cream or coconut cream and a few chocolate curls push it toward celebration.",
+          "It also works beyond Valentine's Day as a make-ahead breakfast or snack: keep the base plain, and vary the fruit layer with whatever is in season."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "Pantry staples plus one punnet of raspberries; frozen berries work when fresh are pricey."
+        ],
+        "bullets": [
+          "Pantry: chia seeds, cocoa powder, maple syrup or honey, vanilla extract, salt, dark chocolate for shaving.",
+          "Produce: raspberries (fresh or frozen), lemon, mint (optional).",
+          "Dairy: milk of choice."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "This dessert is designed to be made ahead: assemble the night before and refrigerate up to 4 days, adding the fresh berry topping at serving. That makes it reliable for a planned Valentine's dinner with no last-minute work.",
+          "Variations: add 1/4 teaspoon espresso powder to deepen the chocolate, stir orange zest into the pudding, or layer with crushed freeze-dried raspberries for intense colour."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Why is my chia pudding runny or clumpy?",
+        "a": "Runny usually means it needs more chilling time or seeds; clumpy means the second whisk was skipped. Whisk at mixing and again after 5 minutes, then chill at least 2 hours."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Can I use frozen raspberries?",
+        "a": "Yes. Thaw them with their juices and mash as written. Frozen berries are often more flavourful than out-of-season fresh ones."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "How far ahead can I make it?",
+        "a": "Assemble up to 4 days ahead and refrigerate covered. Add fresh berries, chocolate shavings and mint just before serving."
+      },
+      {
+        "q": "Can I make it without refined sugar?",
+        "a": "Yes — maple syrup or honey are already the sweeteners here, and ripe raspberries may let you reduce them. Adjust after chilling, since cold dulls sweetness."
       }
     ],
     "relatedSlugs": [
@@ -1836,7 +2648,7 @@
   {
     "slug": "easter-lemon-ricotta-pasta-with-peas",
     "title": "Easter Lemon Ricotta Pasta With Peas",
-    "metaDescription": "Easter Lemon Ricotta Pasta With Peas. Bright lemon zest, creamy ricotta, sweet green peas, and pasta water emulsion.",
+    "metaDescription": "Easter lemon ricotta pasta with peas: silky lemon-ricotta sauce, sweet peas, Parmesan and herbs tossed with hot pasta. Bright spring dinner, 20 minutes.",
     "category": "Cozy Comfort Food Recipes",
     "categorySlug": "cozy-comfort-food-recipes",
     "readTime": "20 min total",
@@ -1862,100 +2674,154 @@
     "updatedAt": "2026-12-21",
     "image": "/images/easter-lemon-ricotta-pasta-with-peas.webp",
     "imageAlt": "Editorial illustration card for Easter Lemon Ricotta Pasta With Peas",
-    "excerpt": "Bright lemon zest, creamy ricotta, sweet green peas, and pasta water emulsion.",
-    "intro": "Easter Lemon Ricotta Pasta With Peas gives you a complete, budget-friendly meal using pantry staples. Bright lemon zest, creamy ricotta, sweet green peas, and pasta water emulsion. Use the servings scaler below to adjust ingredient quantities for solo meal prep or a full weeknight table.",
+    "excerpt": "Silky lemon-ricotta sauce with sweet peas, Parmesan and herbs over hot pasta — a bright spring dinner ready in 20 minutes.",
+    "intro": "Easter lemon ricotta pasta with peas is spring on a plate: a no-cook ricotta sauce loosened with hot pasta water until it turns silky, lemon zest and juice for brightness, and sweet peas that pop against the creamy pasta. It takes about 20 minutes and suits an Easter table or any weeknight that needs something fresh. This research-based version keeps the sauce uncooked so the lemon and herbs stay vivid.",
     "honestyLabel": "Research-based recipe idea — not yet kitchen-tested by our team. Cost and nutrition figures are calculated estimates based on standard US grocery averages and USDA FoodData Central values.",
     "recipe": {
-      "prepTime": "5 min",
-      "cookTime": "15 min",
-      "totalTime": "20 min",
-      "servings": 4,
       "estimatedCostPerServing": "$1.95",
       "estimatedProteinPerServing": "15g",
       "estimatedFibrePerServing": "5g",
       "ingredients": [
         {
+          "amount": 12,
+          "unit": "oz",
+          "item": "short pasta (rigatoni, fusilli or shells)"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fine salt for the pasta water, plus 1/2 tsp for the sauce"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "whole-milk ricotta"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "finely grated Parmesan, plus more to serve"
+        },
+        {
+          "amount": 1,
+          "unit": "whole",
+          "item": "lemon, zested and juiced (about 3 tbsp juice)"
+        },
+        {
           "amount": 2,
           "unit": "tbsp",
-          "item": "olive oil or butter"
-        },
-        {
-          "amount": 3,
-          "unit": "cloves",
-          "item": "garlic, finely minced"
-        },
-        {
-          "amount": 2,
-          "unit": "cans (15 oz) or 1 lb",
-          "item": "main protein, beans, or pasta"
+          "item": "extra-virgin olive oil"
         },
         {
           "amount": 1,
-          "unit": "cup",
-          "item": "sauce, broth, or crushed tomatoes"
+          "unit": "small clove",
+          "item": "garlic, finely grated (optional)"
         },
         {
-          "amount": 1,
+          "amount": 0.25,
           "unit": "tsp",
-          "item": "signature seasoning or fresh herbs"
+          "item": "black pepper"
         },
         {
-          "amount": null,
-          "unit": "to taste",
-          "item": "salt, black pepper, and lemon or cheese"
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "frozen peas"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "chopped fresh basil or mint, plus more to serve"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "reserved hot pasta cooking water"
         }
       ],
       "steps": [
-        "Prep all ingredients before turning on the burner so cooking stays under 20–30 minutes.",
-        "Warm oil in a 10-inch or 12-inch skillet over medium heat and sauté aromatics 2–3 minutes.",
-        "Add the main ingredients and simmer or toss until heated through and glossy.",
-        "Finish with fresh herbs, citrus, or cheese and serve warm."
+        "Bring a large pot of water to a boil and salt it with 1 tablespoon salt. Cook the pasta according to the package until just al dente.",
+        "While the pasta cooks, whisk the ricotta, Parmesan, lemon zest, lemon juice, olive oil, grated garlic if using, 1/2 teaspoon salt and black pepper in a large bowl until smooth. It will be thick — that is correct.",
+        "Add the frozen peas to the pasta pot for the last 2 minutes of cooking so they turn bright green and tender.",
+        "Reserve 3/4 cup of the hot pasta cooking water, then drain the pasta and peas.",
+        "Add the hot pasta and peas to the ricotta bowl with 1/2 cup reserved water. Toss vigorously for 1 minute — the heat and starchy water turn the ricotta into a glossy sauce that coats every piece. Add more water a splash at a time if it looks tight.",
+        "Fold in the chopped basil or mint. Taste and adjust lemon and salt.",
+        "Serve immediately in warm bowls with extra Parmesan, lemon zest and herbs on top."
       ],
       "substitutions": [
-        "Use dairy-free milk/cheese where needed.",
-        "Swap fresh herbs for 1/3 the amount of dried herbs."
+        "Swap peas for asparagus pieces (add for the last 3 minutes) or baby spinach (fold in with the hot pasta off the heat).",
+        "Use part-skim ricotta for a lighter sauce, or blend in 1/4 cup Greek yogurt for extra tang and protein.",
+        "Short pasta holds the sauce best, but linguine or spaghetti works — toss extra thoroughly with the pasta water."
       ],
-      "storage": "Cool within 2 hours and refrigerate in airtight containers for up to 3–4 days (serve drinks fresh).",
+      "storage": "Best eaten immediately; ricotta sauce tightens as it sits. Leftovers keep refrigerated in an airtight container for up to 3 days. Reheat gently in a skillet over low heat with a splash of water or milk, tossing until creamy again — avoid high heat, which can make ricotta grainy. Do not freeze; the sauce separates on thawing. Add fresh lemon and herbs after reheating.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalTime": "20 min",
+      "servings": 4,
       "estimateNote": "Calculated estimate from standard US grocery store unit prices and USDA FoodData Central averages; actual cost and macros vary by brand and portion size."
     },
     "sections": [
       {
-        "heading": "Why This Pantry Formula Works on a Budget",
+        "heading": "Why Ricotta Sauce Works Without Cooking",
         "paragraphs": [
-          "Building weeknight dinners around dried or canned legumes keeps per-serving costs predictable while delivering steady plant protein and dietary fibre. In this easter lemon ricotta pasta with peas plan, the flavour base relies on shelf-stable seasonings so you do not need specialty sauces that sit unused in the fridge.",
-          "Keep a standard 10-inch or 12-inch skillet or heavy pot on medium heat so aromatics soften without scorching. Rinsing canned beans thoroughly under cold water reduces excess sodium and improves texture before they hit the pan."
+          "Ricotta does not need cooking — it needs heat and starch. Hot pasta plus starchy cooking water melts the ricotta into a sauce that clings, while keeping its fresh, milky flavour that a cooked cream sauce loses.",
+          "Lemon does two jobs: zest brings aromatic oils, juice brings acidity. Using both gives a lemon flavour that tastes like the fruit, not just sourness. Peas add sweetness and colour that make the dish read as spring."
+        ]
+      },
+      {
+        "heading": "Technique Tips for a Silky, Not Grainy, Sauce",
+        "paragraphs": [
+          "Ricotta turns grainy when it is overheated or too dry. The pasta water is the fix, added gradually while tossing."
         ],
         "bullets": [
-          "Keep heat at medium so garlic turns golden rather than bitter.",
-          "Use standard USDA safe internal temperatures (165°F / 74°C for poultry, 145°F / 63°C for fish)."
+          "Use whole-milk ricotta if you can; part-skim can be watery and less smooth. Drain very wet ricotta for 10 minutes.",
+          "Reserve more pasta water than you think you need — you can always not use it.",
+          "Toss off the heat in the bowl, not in the hot pot, to protect the ricotta's texture.",
+          "Add peas at the end of the pasta cook so they stay bright green and sweet, not grey and mushy."
         ]
       },
       {
-        "heading": "Prep-Ahead, Reheating, and Food Safety Notes",
+        "heading": "Serving Ideas",
         "paragraphs": [
-          "Cool cooked bean dishes within 2 hours before sealing in shallow airtight containers. Most bean and grain bowls keep well in the refrigerator at 40°F (4°C) or below for 3 to 4 days.",
-          "When reheating, add 1 to 2 tablespoons of water or broth per portion and heat until steaming hot throughout (165°F / 74°C for poultry or reheated leftovers, per USDA food safety guidelines)."
+          "On an Easter table this sits well beside roast lamb, ham or salmon, and it is substantial enough as a vegetarian main with a green salad and crusty bread. A soft-boiled egg on top is a fitting Easter touch.",
+          "For a fuller spring plate, add shaved asparagus, radishes or a handful of arugula folded through at the end. Toasted pine nuts or breadcrumbs add crunch against the creamy pasta."
         ]
       },
       {
-        "heading": "Shopping List Breakdown",
+        "heading": "Shopping List, Grouped",
         "paragraphs": [
-          "Group your grocery trip into pantry staples (beans, tomatoes, spices, grains), fresh aromatics (onion, garlic, herbs), and optional toppings. Buying dried beans in 1-pound bags lowers the cost per serving even further if you have time to soak overnight."
+          "A short spring list built on fridge staples and one bag of frozen peas."
+        ],
+        "bullets": [
+          "Pantry: 12 oz short pasta, extra-virgin olive oil, salt, black pepper.",
+          "Dairy: whole-milk ricotta, Parmesan.",
+          "Produce: lemon, garlic (optional), fresh basil or mint.",
+          "Freezer: frozen peas."
+        ]
+      },
+      {
+        "heading": "Make-Ahead and Variations",
+        "paragraphs": [
+          "The ricotta sauce base (without pasta water) can be whisked up to a day ahead and refrigerated; bring it to room temperature while the pasta cooks so it tosses smoothly. The finished pasta is best fresh, so cook it to order.",
+          "Variations: stir in lemony breadcrumbs for crunch, add crumbled goat cheese with the ricotta, or fold in flaked salmon or shredded chicken to make it a heartier main."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I use dried beans instead of canned?",
-        "a": "Yes. 1 cup of dried beans yields roughly 2.5 to 3 cups cooked, which equals about two standard 15-oz (425 g) cans."
+        "q": "Why did my ricotta sauce turn grainy or dry?",
+        "a": "Too much heat or too little pasta water. Toss off the heat in a bowl and add hot pasta water gradually until the sauce turns glossy and coats the pasta."
       },
       {
-        "q": "How long do leftovers last in the fridge?",
-        "a": "Stored in an airtight container at 40°F (4°C) or below, most cooked bean dishes keep for 3 to 4 days."
+        "q": "Can I use fresh peas instead of frozen?",
+        "a": "Yes. Fresh shelled peas need about 3 minutes in the pasta water. Frozen peas are reliably sweet and need only 2 minutes."
       },
       {
-        "q": "Are the protein and cost numbers exact?",
-        "a": "No. They are calculated estimates based on standard USDA ingredient profiles and typical US supermarket unit prices."
+        "q": "Is this good for an Easter buffet?",
+        "a": "It is best served soon after tossing, since ricotta sauce tightens as it sits. For a buffet, keep the sauce and pasta separate and toss in batches, or serve it warm within about 20 minutes."
+      },
+      {
+        "q": "How do I add more protein?",
+        "a": "Fold in flaked salmon, shredded chicken or a can of drained white beans, or top each bowl with a soft-boiled egg. Extra Parmesan also helps."
       }
     ],
     "relatedSlugs": [

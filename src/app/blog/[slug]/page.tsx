@@ -90,21 +90,20 @@ export default async function ArticlePage({ params }: Props) {
           <span>{post.readTime}</span>
         </div>
 
-        <Image
-          src={post.image}
-          alt={post.imageAlt}
-          width={1200}
-          height={800}
-          priority
-          style={{ width: "100%", height: "auto", borderRadius: "var(--radius)", marginBottom: "18px" }}
-        />
+        <figure className="article-hero">
+          <Image src={post.image} alt={post.imageAlt} width={1400} height={900} priority />
+          {post.recipe && <span className="time-badge time-badge-lg">{post.recipe.totalTime} total</span>}
+          <figcaption>
+            Editorial image for {post.title} — illustration, not a kitchen-test photo.
+          </figcaption>
+        </figure>
 
         <div className="honesty-banner">
           <strong>Editorial Note:</strong> {post.honestyLabel}
         </div>
 
         {post.keyFacts.length > 0 && (
-          <div className="facts-grid">
+          <div className="facts-grid facts-prominent" aria-label="Recipe key facts">
             {post.keyFacts.map((f, i) => (
               <div key={i} className="fact-box">
                 <span>{f.label}</span>
@@ -186,6 +185,25 @@ export default async function ArticlePage({ params }: Props) {
 
         {post.sections.map((sec, idx) => (
           <div key={idx}>
+            {(idx === 1 || idx === 3) && related[idx === 1 ? 0 : 1] && (
+              <figure className="article-break">
+                <Link href={`/${SITE_CONFIG.postRoute}/${related[idx === 1 ? 0 : 1].slug}`}>
+                  <Image
+                    src={related[idx === 1 ? 0 : 1].image}
+                    alt={related[idx === 1 ? 0 : 1].imageAlt}
+                    width={1200}
+                    height={700}
+                  />
+                </Link>
+                <figcaption>
+                  Editorial image — next to try:{" "}
+                  <Link href={`/${SITE_CONFIG.postRoute}/${related[idx === 1 ? 0 : 1].slug}`}>
+                    {related[idx === 1 ? 0 : 1].title}
+                  </Link>{" "}
+                  ({related[idx === 1 ? 0 : 1].recipe?.totalTime ?? related[idx === 1 ? 0 : 1].readTime})
+                </figcaption>
+              </figure>
+            )}
             <section id={`sec-${idx}`} className="article-section">
               <h2>{sec.heading}</h2>
               {sec.paragraphs.map((p, pIdx) => (
@@ -218,24 +236,20 @@ export default async function ArticlePage({ params }: Props) {
         <AuthorBox />
 
         <section className="section" style={{ paddingBottom: 0 }}>
-          <h2>Related Guides</h2>
+          <h2>Related Recipes</h2>
           <div className="grid-3">
             {related.slice(0, 3).map((rel) => (
               <article key={rel.slug} className="card">
-                <Link href={`/${SITE_CONFIG.postRoute}/${rel.slug}`}>
-                  <Image
-                    src={rel.image}
-                    alt={rel.imageAlt}
-                    width={1200}
-                    height={800}
-                    style={{ width: "100%", height: "150px", objectFit: "cover" }}
-                  />
+                <Link href={`/${SITE_CONFIG.postRoute}/${rel.slug}`} className="tile-media">
+                  <Image src={rel.image} alt={rel.imageAlt} width={1200} height={800} />
+                  <span className="time-badge">{rel.recipe?.totalTime ?? rel.readTime}</span>
                 </Link>
                 <div className="card-body">
                   <span className="card-cat">{rel.category}</span>
                   <h3>
                     <Link href={`/${SITE_CONFIG.postRoute}/${rel.slug}`}>{rel.title}</Link>
                   </h3>
+                  <p>{rel.excerpt}</p>
                 </div>
               </article>
             ))}

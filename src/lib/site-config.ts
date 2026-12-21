@@ -34,4 +34,4 @@ export const SITE_CONFIG = {
     }
   ]
 } as const;
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://golden-skillet.vercel.app').replace(/\/+$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://golden-skillet.pages.dev').replace(/\/+$/, '');
