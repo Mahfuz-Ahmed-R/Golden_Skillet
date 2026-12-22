@@ -16,10 +16,10 @@ export function ContactForm() {
   if (submitted) {
     return (
       <div className="tool-box" role="status">
-        <h2>Thanks for reaching out</h2>
-        <p>Your message has been recorded in this browser session. For urgent editorial corrections, please check our About page for publication details.</p>
+        <h2>Your note is ready — but not sent</h2>
+        <p>This form does not send email and nothing was recorded. To reach Golden Skillet, message us on Pinterest: <a href="https://www.pinterest.com/goldenskilletdaily/" target="_blank" rel="noopener noreferrer">@goldenskilletdaily</a>.</p>
         <button type="button" className="btn-secondary" onClick={() => { setSubmitted(false); setName(""); setEmail(""); setMessage(""); }}>
-          Send Another Note
+          Write Another Note
         </button>
       </div>
     );
@@ -27,6 +27,7 @@ export function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} className="tool-box" style={{ display: "grid", gap: "14px" }}>
+      <p style={{ margin: 0 }}>Heads up: this form does not send email. Reach us on Pinterest instead: <a href="https://www.pinterest.com/goldenskilletdaily/" target="_blank" rel="noopener noreferrer">@goldenskilletdaily</a>.</p>
       <label>
         Your Name
         <input
@@ -57,7 +58,7 @@ export function ContactForm() {
           style={{ display: "block", width: "100%", padding: "10px", marginTop: "4px", border: "1px solid var(--line)", background: "var(--bg)", color: "var(--ink)" }}
         />
       </label>
-      <button type="submit" className="btn-primary">Send Message</button>
+      <button type="submit" className="btn-primary">Preview Note</button>
     </form>
   );
 }

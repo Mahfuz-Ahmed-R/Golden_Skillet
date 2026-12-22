@@ -185,25 +185,6 @@ export default async function ArticlePage({ params }: Props) {
 
         {post.sections.map((sec, idx) => (
           <div key={idx}>
-            {(idx === 1 || idx === 3) && related[idx === 1 ? 0 : 1] && (
-              <figure className="article-break">
-                <Link href={`/${SITE_CONFIG.postRoute}/${related[idx === 1 ? 0 : 1].slug}`}>
-                  <Image
-                    src={related[idx === 1 ? 0 : 1].image}
-                    alt={related[idx === 1 ? 0 : 1].imageAlt}
-                    width={1200}
-                    height={700}
-                  />
-                </Link>
-                <figcaption>
-                  Editorial image — next to try:{" "}
-                  <Link href={`/${SITE_CONFIG.postRoute}/${related[idx === 1 ? 0 : 1].slug}`}>
-                    {related[idx === 1 ? 0 : 1].title}
-                  </Link>{" "}
-                  ({related[idx === 1 ? 0 : 1].recipe?.totalTime ?? related[idx === 1 ? 0 : 1].readTime})
-                </figcaption>
-              </figure>
-            )}
             <section id={`sec-${idx}`} className="article-section">
               <h2>{sec.heading}</h2>
               {sec.paragraphs.map((p, pIdx) => (
@@ -217,6 +198,33 @@ export default async function ArticlePage({ params }: Props) {
                 </ul>
               )}
             </section>
+            {idx === 1 && (
+              <figure className="article-break">
+                <Image
+                  src={`/images/${post.slug}-middle.webp`}
+                  alt={`Close-up detail view of ${post.title}`}
+                  width={1200}
+                  height={800}
+                />
+                <figcaption>
+                  Detail view of {post.title} — editorial illustration, not a kitchen-test photo.
+                </figcaption>
+              </figure>
+            )}
+            {idx === post.sections.length - 1 && (
+              <figure className="article-break">
+                <Image
+                  src={`/images/${post.slug}-end.webp`}
+                  alt={`${post.title} with two more ${post.category.toLowerCase()} ideas — save this recipe collage`}
+                  width={1200}
+                  height={800}
+                />
+                <figcaption>
+                  Save this recipe: {post.title} with more {post.category.toLowerCase()} ideas
+                  below — editorial collage, not a kitchen-test photo.
+                </figcaption>
+              </figure>
+            )}
           </div>
         ))}
 
