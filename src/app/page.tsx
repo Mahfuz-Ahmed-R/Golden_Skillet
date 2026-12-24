@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getAllPosts, type Post } from "@/lib/posts";
 import { websiteJsonLd } from "@/lib/ld";
 import { SITE_CONFIG } from "@/lib/site-config";
+import { CountUp, HeroSlideshow, type SlideItem } from "@/components/MotionPrimitives";
 
 function minutes(post: Post): number {
   const m = post.recipe?.totalTime.match(/(\d+)/);
@@ -43,6 +44,13 @@ export default function HomePage() {
   const times = posts.map(minutes).filter((t) => t < 999);
   const quickCount = times.filter((t) => t <= 30).length;
   const more = posts.filter((p) => p.slug !== cover.slug).slice(0, 9);
+  const slides: SlideItem[] = (collage.length ? collage : posts.slice(0, 4)).map((post) => ({
+    src: post.image,
+    alt: post.imageAlt,
+    caption: `${post.title.split("—")[0].split("(")[0].trim()} · ${post.recipe?.totalTime ?? post.readTime}`,
+    href: `/${SITE_CONFIG.postRoute}/${post.slug}`,
+  }));
+  const marqueeText = posts.map((p) => p.title.toUpperCase()).join("  ·  ") + "  ·  ";
 
   return (
     <>
@@ -55,14 +63,16 @@ export default function HomePage() {
         <div className="wrap">
           <div className="hero-grid">
             <div>
-              <p className="kicker">{SITE_CONFIG.niche} · {SITE_CONFIG.pinterest} on Pinterest</p>
-              <h1>{SITE_CONFIG.heroTitle}</h1>
-              <p className="lede hero-lede">
+              <p className="kicker fade-up" style={{ animationDelay: "0.05s" }}>
+                {SITE_CONFIG.niche} · {SITE_CONFIG.pinterest} on Pinterest
+              </p>
+              <h1 className="fade-up" style={{ animationDelay: "0.12s" }}>{SITE_CONFIG.heroTitle}</h1>
+              <p className="lede hero-lede fade-up" style={{ animationDelay: "0.2s" }}>
                 Cheesy pizza beans, 15-minute chili noodles, hot honey salmon and
                 cafe-style matcha — exact quantities, clear steps, print button on
                 every recipe, and honest estimates instead of hype.
               </p>
-              <form action={`/${SITE_CONFIG.postRoute}`} method="get" className="search-row">
+              <form action={`/${SITE_CONFIG.postRoute}`} method="get" className="search-row fade-up" style={{ animationDelay: "0.28s" }}>
                 <input
                   type="search"
                   name="q"
@@ -71,35 +81,25 @@ export default function HomePage() {
                 />
                 <button type="submit" className="btn-primary">Search</button>
               </form>
-              <dl className="hero-stats" aria-label="Golden Skillet at a glance">
-                <div><dt>{posts.length}</dt><dd>recipes</dd></div>
-                <div><dt>{SITE_CONFIG.categories.length}</dt><dd>categories</dd></div>
+              <dl className="hero-stats fade-up" style={{ animationDelay: "0.34s" }} aria-label="Golden Skillet at a glance">
+                <div><dt><CountUp target={posts.length} /></dt><dd>recipes</dd></div>
+                <div><dt><CountUp target={SITE_CONFIG.categories.length} /></dt><dd>categories</dd></div>
                 <div><dt>{Math.min(...times)}–{Math.max(...times)} min</dt><dd>total time range</dd></div>
-                <div><dt>{quickCount} of {posts.length}</dt><dd>ready in 30 min or less</dd></div>
+                <div><dt><CountUp target={quickCount} /> of {posts.length}</dt><dd>ready in 30 min or less</dd></div>
               </dl>
             </div>
 
-            <div className="hero-collage" aria-label="Featured recipe photos">
-              {collage.map((post, i) => (
-                <Link
-                  key={post.slug}
-                  href={`/${SITE_CONFIG.postRoute}/${post.slug}`}
-                  className={`collage-item collage-${i + 1}`}
-                >
-                  <Image
-                    src={post.image}
-                    alt={post.imageAlt}
-                    width={800}
-                    height={800}
-                    priority={i < 2}
-                  />
-                  <span className="collage-label">{post.title.split("—")[0].split("(")[0].trim()}</span>
-                </Link>
-              ))}
-            </div>
+            <HeroSlideshow slides={slides} ariaLabel="Featured recipe photos" />
           </div>
         </div>
       </section>
+
+      <div className="marquee" aria-hidden="true">
+        <div className="marquee-track">
+          <span>{marqueeText}</span>
+          <span>{marqueeText}</span>
+        </div>
+      </div>
 
       <section className="section">
         <div className="wrap">

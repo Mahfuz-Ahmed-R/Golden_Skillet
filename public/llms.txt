@@ -1,8 +1,8 @@
-# Golden Skillet
+﻿# Golden Skillet
 
 > Fast 30-minute dinners, viral bean skillets, cozy comfort food, and easy mocktails.
 
-Golden Skillet publishes fast, approachable recipes—from 25-minute Pizza Beans to 15-minute noodles and mocktails.
+Golden Skillet publishes fast, approachable recipesâ€”from 25-minute Pizza Beans to 15-minute noodles and mocktails.
 
 ## Categories
 - Quick 30 Minute Dinner Recipes: /category/quick-30-minute-dinner-recipes
@@ -12,7 +12,7 @@ Golden Skillet publishes fast, approachable recipes—from 25-minute Pizza Beans
 - Easy Drinks and Mocktails: /category/easy-drinks-and-mocktails
 
 ## Articles
-- Pizza Beans Recipe — Easy, Cheesy, 25 Minutes: /blog/pizza-beans-recipe-easy-cheesy-25-minutes
+- Pizza Beans Recipe â€” Easy, Cheesy, 25 Minutes: /blog/pizza-beans-recipe-easy-cheesy-25-minutes
 - Creamy Miso Butter Beans Recipe (20-Minute Skillet): /blog/creamy-miso-butter-beans-recipe-20-minute-skillet
 - Crispy Garlic Chili Oil Noodles (15 Minutes): /blog/crispy-garlic-chili-oil-noodles-15-minutes
 - One-Pan Marry Me Chickpeas and Spinach: /blog/one-pan-marry-me-chickpeas-and-spinach
@@ -27,3 +27,8 @@ Golden Skillet publishes fast, approachable recipes—from 25-minute Pizza Beans
 - 15-Minute Garlic Butter Shrimp & Zucchini: /blog/15-minute-garlic-butter-shrimp-zucchini
 - Valentine's Raspberry Chocolate Chia Pudding: /blog/valentine-s-raspberry-chocolate-chia-pudding
 - Easter Lemon Ricotta Pasta With Peas: /blog/easter-lemon-ricotta-pasta-with-peas
+
+## Sitemap & Feed
+- [XML Sitemap](https://golden-skillet.pages.dev/sitemap.xml)
+- [RSS Feed](https://golden-skillet.pages.dev/feed.xml)
+
